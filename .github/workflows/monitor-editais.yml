@@ -98,18 +98,23 @@ jobs:
         run: |
           python main.py
 
-      - name: Persistir banco (para o próximo run enviar só os novos)
+      - name: Gerar editais.json (para consumo externo)
+        if: success() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        run: |
+          python exportar_json.py
+
+      - name: Persistir banco e JSON (para o próximo run enviar só os novos)
         if: success() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain data/editais.db)" ]; then
-            git add data/editais.db
-            git commit -m "chore: atualiza banco de editais [skip ci]"
+          if [ -n "$(git status --porcelain data/editais.db editais.json)" ]; then
+            git add data/editais.db editais.json
+            git commit -m "chore: atualiza banco e editais.json [skip ci]"
             git pull --rebase --autostash origin main || true
             git push
           else
-            echo "Banco sem alterações; nada a persistir."
+            echo "Sem alterações para persistir."
           fi
 
       - name: Upload logs (se houver erro)
