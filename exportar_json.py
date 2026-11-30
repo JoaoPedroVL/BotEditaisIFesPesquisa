@@ -9,8 +9,8 @@ Campos incluídos:
     id, orgao, titulo, link, prazo_inscricao, valor, objeto, publico_alvo,
     resumo, principais_requisitos, tipo_edital, data_coleta, data_analise
 
-Critério de inclusão: analisado=1, encerrado=0, ong_pode_participar em
-('sim','incerto') e inscricoes_abertas em ('sim','incerto').
+Critério de inclusão: analisado=1 e encerrado=0 (todos os editais abertos,
+independentemente de serem para ONGs, IFES ou outro tipo).
 """
 
 from __future__ import annotations
@@ -49,12 +49,6 @@ def carregar_banco() -> list[dict[str, Any]]:
         try:
             res = json.loads(linha["resultado_json"] or "{}")
         except (TypeError, ValueError):
-            continue
-
-        # Só inclui se ainda está aberto e é potencialmente elegível
-        if res.get("ong_pode_participar") not in ("sim", "incerto"):
-            continue
-        if res.get("inscricoes_abertas") not in ("sim", "incerto"):
             continue
 
         editais.append(
