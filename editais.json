@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-11-30T22:07:22",
-  "total": 78,
+  "gerado_em": "2026-12-04T07:16:19",
+  "total": 68,
   "editais": [
     {
       "id": 83,
@@ -20,50 +20,8 @@
         "Cronograma de execução detalhado"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:06:27",
+      "data_coleta": "2026-12-04T07:13:15",
       "data_analise": "2026-11-25T13:39:43"
-    },
-    {
-      "id": 22,
-      "orgao": "CAPES",
-      "titulo": "PROGRAMA DE BOLSAS PARA PESQUISA CAPES/HUMBOLDT - EDITAL N° 14/2022 - ALTERAÇÃO",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/programa-bolsas-para-pesquisa-capeshumboldt",
-      "prazo_inscricao": "01 de Junho de 2022 até às 17:00 do dia 30 de Novembro de 2022",
-      "valor": "não informado",
-      "objeto": "Financia bolsas para pesquisadores brasileiros altamente qualificados, com vínculo ou não em instituições de ensino ou pesquisa, para estadias de pesquisa no exterior, especialmente na Alemanha. O programa visa internacionalizar a pesquisa e aprimorar a produção científica em cooperação com pesquisadores alemães.",
-      "publico_alvo": "Pesquisadores brasileiros altamente qualificados, com vínculo ou não em instituições de ensino ou pesquisa, em qualquer área do conhecimento.",
-      "resumo": "O edital oferece bolsas de pesquisa para pesquisadores brasileiros altamente qualificados, sem vínculo obrigatório, para estadias de pesquisa no exterior em cooperação com a Alemanha. As inscrições são feitas simultaneamente no Brasil (CAPES) e na Alemanha, com prazo final em novembro de 2022. São exigidos registro ORCID e submissão de documentos completos.",
-      "principais_requisitos": [
-        "registro no ORCID (orcid.org)",
-        "inscrições simultâneas no Brasil e na Alemanha",
-        "vínculo com instituição de ensino ou pesquisa brasileira",
-        "doutorado concluído há menos de 4 anos (pós-doutorado) ou 12 anos (pesquisador experiente)"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:06:13",
-      "data_analise": "2026-11-25T12:29:07"
-    },
-    {
-      "id": 19,
-      "orgao": "CAPES",
-      "titulo": "PROGRAMA CAPES/UNIVERSIDADE DE PURDUE PARA PROJETOS CONJUNTOS DE PESQUISA",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-purdue-para-projetos-conjuntos-de-pesquisa",
-      "prazo_inscricao": "10 de junho de 2026",
-      "valor": "não informado",
-      "objeto": "Selecionar projetos conjuntos de pesquisa desenvolvidos por grupos brasileiros e estadunidenses vinculados a instituições de ensino superior. O objetivo é apoiar e fomentar o intercâmbio científico entre os grupos.",
-      "publico_alvo": "grupos de pesquisa brasileiros e estadunidenses vinculados a instituições de ensino superior ou de pesquisa",
-      "resumo": "O edital CAPES/Purdue destina-se à seleção de projetos de pesquisa conjunta entre instituições brasileiras e a Universidade de Purdue. Financia bolsas de doutorado sanduíche e pós-doutorado, com recursos por até 4 anos. As inscrições encerram em 10 de junho de 2026 e são feitas exclusivamente online. Só o coordenador pode inscrever os candidatos.",
-      "principais_requisitos": [
-        "Projeto conjunto de pesquisa desenvolvido por grupos brasileiros e estadunidenses vinculados a instituições de ensino superior ou de pesquisa",
-        "Duração máxima de financiamento: 4 anos",
-        "Missões de trabalho com duração entre 7 e 10 dias",
-        "Documentação obrigatória anexada eletronicamente ao formulário de inscrição",
-        "Inscrição gratuita via internet, preenchimento do formulário",
-        "Somente o coordenador do projeto pode realizar a inscrição dos candidatos"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:06:00",
-      "data_analise": "2026-11-25T12:27:20"
     },
     {
       "id": 82,
@@ -84,7 +42,7 @@
         "Respeitar prazos de análise e recursos"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:05:48",
+      "data_coleta": "2026-12-04T07:13:02",
       "data_analise": "2026-11-25T13:38:56"
     },
     {
@@ -103,7 +61,7 @@
         "Apresentação por titular de Pró-reitoria de pós-graduação ou equivalente"
       ],
       "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-11-30T22:05:31",
+      "data_coleta": "2026-12-04T07:12:41",
       "data_analise": "2026-11-25T13:36:47"
     },
     {
@@ -124,7 +82,7 @@
         "Prazo de execução de 24 meses"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:05:18",
+      "data_coleta": "2026-12-04T07:12:30",
       "data_analise": "2026-11-25T13:36:03"
     },
     {
@@ -146,7 +104,7 @@
         "Solicitar parcelamento, com parcela mínima de 20% do valor da bolsa"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:05:10",
+      "data_coleta": "2026-12-04T07:12:21",
       "data_analise": "2026-11-25T13:34:00"
     },
     {
@@ -166,7 +124,7 @@
         "Estágio vinculado a projetos de PD&I desenvolvidos em IES/P no Espírito Santo"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:05:01",
+      "data_coleta": "2026-12-04T07:12:11",
       "data_analise": "2026-11-25T13:32:51"
     },
     {
@@ -188,7 +146,7 @@
         "Observância à Lei Complementar 978/2021 e manual de recursos da FAPES"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:04:54",
+      "data_coleta": "2026-12-04T07:12:03",
       "data_analise": "2026-11-25T13:30:35"
     },
     {
@@ -210,7 +168,7 @@
         "Prazo máximo de execução de 12 meses"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:04:45",
+      "data_coleta": "2026-12-04T07:11:54",
       "data_analise": "2026-11-25T13:29:53"
     },
     {
@@ -232,7 +190,7 @@
         "Prestação de contas entregue em até 30 dias após a contratação"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:04:37",
+      "data_coleta": "2026-12-04T07:11:45",
       "data_analise": "2026-11-25T13:28:57"
     },
     {
@@ -253,7 +211,7 @@
         "projeto artístico original e inédita"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:04:28",
+      "data_coleta": "2026-12-04T07:11:36",
       "data_analise": "2026-11-25T13:28:09"
     },
     {
@@ -274,7 +232,7 @@
         "apresentar apenas uma proposta no âmbito do edital"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:04:16",
+      "data_coleta": "2026-12-04T07:11:26",
       "data_analise": "2026-11-25T13:27:21"
     },
     {
@@ -292,29 +250,8 @@
         "ter currículo Lattes atualizado há até 6 meses da submissão"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:04:03",
+      "data_coleta": "2026-12-04T07:11:02",
       "data_analise": "2026-11-25T13:26:26"
-    },
-    {
-      "id": 18,
-      "orgao": "CAPES",
-      "titulo": "EDITAL 6/2026 - PROGRAMA DE DESENVOLVIMENTO DA PÓS-GRADUAÇÃO (PDPG) – PARCERIAS ESTRATÉGICAS NOS ESTADOS V – REDE DE PESQUISA E DESENVOLVIMENTO DA AMAZÔNIA LEGAL",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-amazonia-legal",
-      "prazo_inscricao": "02 de outubro de 2026",
-      "valor": "R$ 114.861.794,40",
-      "objeto": "Financia o desenvolvimento de programas de pós‑graduação na Amazônia Legal, reduzindo assimetrias regionais e apoiando a formação, fixação e internacionalização de recursos humanos de alto nível para pesquisa, inovação e produção científica. O programa também promove redes de colaboração e a interiorização da pós‑graduação.",
-      "publico_alvo": "Dirigentes de Fundação Estadual de Amparo à Pesquisa (FAP) vinculadas ao CONFAP",
-      "resumo": "O edital destina recursos da CAPES para apoiar programas de pós‑graduação na Amazônia Legal. Financia até 36 projetos, com contrapartida mínima de 20% da FAP. Os proponentes devem ser dirigentes de FAP vinculadas ao CONFAP. As propostas devem estar alinhadas a eixos estratégicos e ser submetidas até 02/10/2026. O objetivo é reduzir assimetrias regionais, formar recursos humanos de alto nível e promover pesquisa e inovação sustentável.",
-      "principais_requisitos": [
-        "Dirigente de FAP vinculada ao CONFAP",
-        "Alinhamento a um ou mais eixos estratégicos",
-        "Contrapartida mínima de 20% do valor da CAPES",
-        "Submissão via SICAPES até 17h de 02 de outubro de 2026",
-        "Máximo de 36 projetos financiados"
-      ],
-      "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-11-30T22:03:50",
-      "data_analise": "2026-11-25T12:26:49"
     },
     {
       "id": 70,
@@ -334,7 +271,7 @@
         "Possuir vínculo com a instituição de ensino superior"
       ],
       "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-11-30T22:03:37",
+      "data_coleta": "2026-12-04T07:10:52",
       "data_analise": "2026-11-25T13:25:48"
     },
     {
@@ -356,7 +293,7 @@
         "Pesquisadores ativos e vinculados a instituições públicas ou privadas"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:03:18",
+      "data_coleta": "2026-12-04T07:10:30",
       "data_analise": "2026-11-25T13:24:37"
     },
     {
@@ -378,7 +315,7 @@
         "Adimplente junto à FAPES"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:03:12",
+      "data_coleta": "2026-12-04T07:10:24",
       "data_analise": "2026-11-25T13:24:08"
     },
     {
@@ -400,7 +337,7 @@
         "Duração da missão entre 1 e 3 meses, conforme tabela de estágio técnico-científico"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:03:08",
+      "data_coleta": "2026-12-04T07:10:19",
       "data_analise": "2026-11-25T13:23:39"
     },
     {
@@ -422,7 +359,7 @@
         "Adimplente junto à FAPES"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:03:01",
+      "data_coleta": "2026-12-04T07:10:16",
       "data_analise": "2026-11-25T13:23:06"
     },
     {
@@ -443,7 +380,7 @@
         "Seguir critérios de elegibilidade e apresentar documentos exigidos no item 5.4"
       ],
       "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-11-30T22:02:54",
+      "data_coleta": "2026-12-04T07:10:09",
       "data_analise": "2026-11-25T13:22:31"
     },
     {
@@ -458,7 +395,7 @@
       "resumo": "Edital PRPPG N° 03/2026 trata de cadastro de reservas para PIBIC/PIVIC e similares. Não há detalhes de público, prazo ou valores.",
       "principais_requisitos": [],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:02:48",
+      "data_coleta": "2026-12-04T07:10:04",
       "data_analise": "2026-11-25T13:21:46"
     },
     {
@@ -473,7 +410,7 @@
       "resumo": "O edital apoia alunos do ensino médio do IFES e seus orientadores em feiras de ciências e olimpíadas. Não há informações sobre participação, prazos ou valores.",
       "principais_requisitos": [],
       "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-11-30T22:02:44",
+      "data_coleta": "2026-12-04T07:10:00",
       "data_analise": "2026-11-25T13:21:29"
     },
     {
@@ -488,7 +425,7 @@
       "resumo": "Edital PRPPG N° 02/2026 trata de cadastro de reserva para novos pesquisadores. Não há detalhes de público, requisitos ou prazo.",
       "principais_requisitos": [],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:02:41",
+      "data_coleta": "2026-12-04T07:09:57",
       "data_analise": "2026-11-25T13:20:51"
     },
     {
@@ -510,7 +447,7 @@
         "Ter despesas de transporte e diárias custeadas"
       ],
       "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-11-30T22:02:37",
+      "data_coleta": "2026-12-04T07:09:54",
       "data_analise": "2026-11-25T13:20:31"
     },
     {
@@ -529,7 +466,7 @@
         "Disponibilidade para contato eletrônico e reuniões conforme cronograma"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:02:32",
+      "data_coleta": "2026-12-04T07:09:49",
       "data_analise": "2026-11-25T13:19:55"
     },
     {
@@ -547,7 +484,7 @@
         "Apresentar a documentação exigida até 1º de fevereiro de 2026, às 23h59m"
       ],
       "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-11-30T22:02:27",
+      "data_coleta": "2026-12-04T07:09:44",
       "data_analise": "2026-11-25T13:19:30"
     },
     {
@@ -569,7 +506,7 @@
         "Respeitar os procedimentos e prazos regulamentares"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:02:14",
+      "data_coleta": "2026-12-04T07:09:32",
       "data_analise": "2026-11-25T13:18:44"
     },
     {
@@ -591,7 +528,7 @@
         "Propostas idênticas a editais anteriores não serão aceitas"
       ],
       "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-11-30T22:02:01",
+      "data_coleta": "2026-12-04T07:09:19",
       "data_analise": "2026-11-25T13:18:09"
     },
     {
@@ -611,7 +548,7 @@
         "Possuir aptidão para matrícula (ex.: não ter impedimentos que impeçam a participação)"
       ],
       "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-11-30T22:01:50",
+      "data_coleta": "2026-12-04T07:09:08",
       "data_analise": "2026-11-25T13:17:27"
     },
     {
@@ -633,7 +570,7 @@
         "Pagamento do valor da área e assinatura do Termo de Adesão"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:01:32",
+      "data_coleta": "2026-12-04T07:08:51",
       "data_analise": "2026-11-25T13:16:44"
     },
     {
@@ -653,7 +590,7 @@
         "Representante com poder de decisão (sócio ou gestor)"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:01:27",
+      "data_coleta": "2026-12-04T07:08:46",
       "data_analise": "2026-11-25T13:16:10"
     },
     {
@@ -675,7 +612,7 @@
         "Não enviar proposta diretamente ao SEBRAE/RS"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:01:22",
+      "data_coleta": "2026-12-04T07:08:41",
       "data_analise": "2026-11-25T13:15:30"
     },
     {
@@ -697,7 +634,7 @@
         "Execução do projeto em até 12 meses, recursos non reembolsáveis"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:01:16",
+      "data_coleta": "2026-12-04T07:08:33",
       "data_analise": "2026-11-25T13:14:54"
     },
     {
@@ -719,71 +656,8 @@
         "Participar das três etapas da seleção (entrega, avaliação e formalização)"
       ],
       "tipo_edital": "ongs",
-      "data_coleta": "2026-11-30T22:01:06",
+      "data_coleta": "2026-12-04T07:08:25",
       "data_analise": "2026-11-25T13:13:58"
-    },
-    {
-      "id": 11,
-      "orgao": "FAPES",
-      "titulo": "EDITAL FAPES Nº 10/2026 - DR. EMPREENDEDOR CAPIXABA",
-      "link": "https://fapes.es.gov.br/media/Portif%C3%B3lios/edital_fapes_no_10-2026_-_dr-_empreendedor_capixaba_-_1a_alteracao_.pdf?v=1791989790000",
-      "prazo_inscricao": "não informado",
-      "valor": "não informado",
-      "objeto": "Fomentar projetos de pesquisa e desenvolvimento de produtos (bens e serviços) ou processos inovadores, conduzidos por doutores, para criar ou fortalecer micro e pequenas empresas de base tecnológica no Espírito Santo.",
-      "publico_alvo": "Pessoas físicas com titulação de Doutorado, apoiadas por Instituições de Ensino Superior ou Pesquisa (IES/P) ou Instituições Científicas, Tecnológicas e de Inovação (ICTs), públicas ou privadas, sediadas no Espírito Santo.",
-      "resumo": "O edital da FAPES apoia doutores com projetos de pesquisa e desenvolvimento de produtos ou processos inovadores. O objetivo é criar ou fortalecer micro e pequenas empresas de base tecnológica no Espírito Santo. Podem participar pessoas físicas com doutorado, apoiadas por instituições de ensino ou pesquisa. Não há informação clara sobre prazos e valores no texto disponível.",
-      "principais_requisitos": [
-        "Titulação de Doutorado",
-        "Apoio por IES/P ou ICTs pública ou privada sediada no Espírito Santo",
-        "Prazo de execução de 24 meses",
-        "Contrapartida financeira de 5% da empresa",
-        "Projeto de pesquisa e desenvolvimento de produtos ou processos inovadores"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:00:26",
-      "data_analise": "2026-11-25T12:21:46"
-    },
-    {
-      "id": 10,
-      "orgao": "FAPES",
-      "titulo": "EDITAL FAPES Nº 29 /2026 - INOVAJR",
-      "link": "https://fapes.es.gov.br/media/Editais/edital_fapes_n_29-2026_-_programa_inovajr_-_lancamento.pdf?v=1793993618000",
-      "prazo_inscricao": "não informado",
-      "valor": "R$3,943 milhões",
-      "objeto": "Financia o desenvolvimento de soluções tecnológicas para desafios prioritários do Espírito Santo. Apoia a criação e teste de protótipos por equipes de professores e estudantes.",
-      "publico_alvo": "Instituições de ensino superior (públicas ou privadas) e de pesquisa do governo do ES; instituições de ensino médio ou profissional técnico (públicas ou privadas); professores e estudantes regularmente matriculados.",
-      "resumo": "O edital InovaJr destina recursos para desenvolver soluções tecnológicas de desafios do Espírito Santo. Apoia desafios propostos por instituições de ensino superior ou pesquisa e propostas de solução por escolas médio ou técnico. Financia até R$10 mil por desafio e por solução, com possibilidade de bolsas. Execução limitada a 8 meses e inscrições abertas enquanto o prazo de submissão não expirar.",
-      "principais_requisitos": [
-        "Vínculo estatutário ou temporário com prazo remanescente",
-        "Tutor ou coordenador da equipe",
-        "Equipe com 3 a 5 estudantes matriculados",
-        "Viabilidade de execução dentro do prazo e recursos",
-        "Conta bancária informada à Fapes"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:00:17",
-      "data_analise": "2026-11-25T12:19:53"
-    },
-    {
-      "id": 9,
-      "orgao": "FAPES",
-      "titulo": "EDITAL FAPES Nº 28/2026 - ELAS INOVAM",
-      "link": "https://fapes.es.gov.br/media/Editais/edital_fapes_n_28-2026_-_elas_inovam_-lancamento.pdf?v=1794337738000",
-      "prazo_inscricao": "não informado",
-      "valor": "até R$ 3,204 milhões (três milhões, duzentos e quatro mil reais)",
-      "objeto": "Apoiar soluções inovadoras e negócios liderados por mulheres no Espírito Santo, por meio de subvenção econômica, bolsa e oficinas e mentorias em parceria com o Sebrae-ES.",
-      "publico_alvo": "Mulheres com 18 anos ou mais, residentes no Espírito Santo, que sejam ou constituam uma empresa beneficiária (CNPJ) para contratação.",
-      "resumo": "O Edital FAPES 28/2026 Elas Inovam apoia negócios inovadores liderados por mulheres no Espírito Santo. Oferece subvenção econômica, bolsas e mentorias em parceria com o Sebrae-ES, divididos em dois ciclos: Ideação (até R$ 30 mil) e Consolidação (até R$ 50 mil). Podem participar mulheres maiores de 18 anos residentes no estado, mediante empresa (CNPJ).",
-      "principais_requisitos": [
-        "Mulher com 18 anos ou mais",
-        "Residente no Espírito Santo",
-        "Ser representante legal da empresa beneficiária",
-        "Empresa pode ser constituída após seleção (prazo de 20 dias)",
-        "Contrapartida financeira de 5% da subvenção"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-30T22:00:12",
-      "data_analise": "2026-11-25T12:19:24"
     },
     {
       "id": 46,
@@ -804,8 +678,691 @@
         "Divulgação dos resultados"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:25:49",
+      "data_coleta": "2026-12-04T07:08:12",
       "data_analise": "2026-11-25T13:12:57"
+    },
+    {
+      "id": 38,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Plano Nacional de Formação de Professores da Educação Básica (Parfor)",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
+      "prazo_inscricao": "até 17h do dia 17/11/2026 (Horário Oficial de Brasília)",
+      "valor": "não informado",
+      "objeto": "Fomentar a oferta de cursos de licenciatura para formação inicial de professores em serviço na rede pública de educação básica, incluindo primeira licenciatura, segunda licenciatura e formação pedagógica.",
+      "publico_alvo": "Instituições de Ensino Superior (IES) e professores da rede pública de educação básica em exercício.",
+      "resumo": "O Parfor é um programa da CAPES que oferece cursos de licenciatura para professores da rede pública de educação básica. As Instituições de Ensino Superior (IES) devem enviar propostas pelo SiCapes. Os professores precisam ter currículo na Plataforma Freire e atuar na rede pública. O prazo para envio de propostas pelas IES terminou em 17/11/2026. Não há valor total do edital informado.",
+      "principais_requisitos": [
+        "Enviar proposta no SiCapes até 17/11/2026 (para IES)",
+        "Ter currículo cadastrado na Plataforma Freire (para professores)",
+        "Manifestar interesse em curso de licenciatura na Plataforma Freire",
+        "Ter participação deferida pela secretaria de educação",
+        "Comprovar exercício da docência na rede pública de educação básica",
+        "Atuar na área do curso solicitado"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:06:49",
+      "data_analise": "2026-11-25T12:43:14"
+    },
+    {
+      "id": 36,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa de Desenvolvimento Acadêmico Indígena (PDAI)",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/programa-de-desenvolvimento-academico-indigena-pdai",
+      "prazo_inscricao": "05/11/2026 a 11/11/2026",
+      "valor": "R$ 2.100,00 e R$ 3.100,00",
+      "objeto": "O programa visa ampliar o acesso, a permanência e a formação de estudantes indígenas na pós-graduação stricto sensu, reduzindo desigualdades e fortalecendo a produção científica indígena. O edital regulamenta a seleção de programas participantes e a concessão de bolsas de mestrado e doutorado.",
+      "publico_alvo": "estudantes indígenas matriculados ou interessados em mestrado e doutorado",
+      "resumo": "O edital CAPES nº 23/2026 destina-se a apoiar estudantes indígenas em mestrado e doutorado, oferecendo bolsas mensais de R$ 2.100,00 a R$ 3.100,00. As inscrições vão de 05 a 11 de novembro de 2026, com etapas de análise, recursos e homologação até março de 2027.",
+      "principais_requisitos": [
+        "Ser estudante indígena",
+        "Estar matriculado em programa de pós‑graduação (PPG)",
+        "Apresentar documentação exigida (Termo de Adesão, Declaração de Pertencimento Étnico)",
+        "Inscrição entre 05 e 11 de novembro de 2026",
+        "Possuir bolsa CAPES de mestrado ou doutorado",
+        "Passar por análise documental e seleção pelos PPGs"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:06:21",
+      "data_analise": "2026-11-25T12:41:06"
+    },
+    {
+      "id": 33,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026",
+      "link": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
+      "prazo_inscricao": "não informado",
+      "valor": "não informado",
+      "objeto": "Avaliar propostas de curso novo em nível de mestrado e/ou doutorado para autorizar a oferta de programas de pós-graduação stricto sensu em todo o país. O edital destina-se a receber e analisar propostas de novos cursos, considerando modalidades acadêmicas ou profissionais, presenciais ou a distância.",
+      "publico_alvo": "Docentes ou pesquisadores vinculados a instituições de ensino superior cadastradas na CAPES",
+      "resumo": "Edital CAPES nº 20/2026 abre inscrições para propostas de curso novo em nível de mestrado ou doutorado. Podem submeter IES cadastradas ou atualizadas na Plataforma Sucupira, com requisitos de infraestrutura e docentes. O prazo final de envio da proposta não está especificado no trecho. A participação de ONGs não é prevista.",
+      "principais_requisitos": [
+        "Grupo de docentes/pesquisadores com liderança",
+        "Instalações físicas, laboratórios, biblioteca e recursos de informática",
+        "Instituição cadastrada/atualizada na Plataforma Sucupira",
+        "Proposta vinculada à mesma modalidade de programa preexistente",
+        "Cadastro/atualização até 18h 19/11/2026",
+        "Respeitar prazo final de envio da proposta"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:05:45",
+      "data_analise": "2026-11-25T12:38:14"
+    },
+    {
+      "id": 32,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa CAPES/Universidade em Buffalo (CAPES/UB) - Professor Visitante",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-universidade-em-buffalo-capes-ub-professor-visitante",
+      "prazo_inscricao": "Até às 17h do dia 31 de agosto de 2026 (horário oficial de Brasília)",
+      "valor": "até R$ 3.262.700,00",
+      "objeto": "Seleção de bolsistas nas modalidades Professor Visitante Sênior e Júnior no Exterior para atividades de pesquisa, orientações, docência e visitas técnicas na Universidade em Buffalo, nos EUA.",
+      "publico_alvo": "Professores ou pesquisadores com vínculo empregatício com Instituições de Ensino Superior, institutos e centros de pesquisa do Brasil",
+      "resumo": "O edital seleciona professores e pesquisadores vinculados a instituições de ensino superior brasileiras para bolsas de visitante sênior ou júnior na Universidade em Buffalo, nos EUA. As atividades incluem pesquisa, orientação, docência e visitas técnicas. As inscrições são gratuitas e online, com prazo até 31 de agosto de 2026. O valor total é de até R$ 3.262.700,00 para 20 bolsistas.",
+      "principais_requisitos": [
+        "Vínculo empregatício com Instituições de Ensino Superior, institutos e centros de pesquisa do Brasil",
+        "Formação e experiência profissional com contribuição inovadora",
+        "Inscrição gratuita e exclusivamente pela internet",
+        "Envio da documentação obrigatória até o prazo final",
+        "Relevância para o desenvolvimento científico e tecnológico da área no Brasil"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:05:21",
+      "data_analise": "2026-11-25T12:37:31"
+    },
+    {
+      "id": 31,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa Caminhos Amefricanos",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
+      "prazo_inscricao": "22 de maio de 2026",
+      "valor": "não informado",
+      "objeto": "Financia intercâmbios de curta duração no exterior para docentes e discentes pretas, pardas ou quilombolas. O objetivo é combater o racismo e promover a História e Cultura Africana e a Educação de Relações Étnico‑Raciais.",
+      "publico_alvo": "Docentes da educação básica pública pretas, pardas ou quilombolas; e discentes pretas, pardas ou quilombolas matriculados a partir do 5º semestre de licenciaturas em instituições de ensino superior públicas.",
+      "resumo": "Edital CAPES financia intercâmbios curtos no exterior para docentes e discentes pretas, pardas ou quilombolas. São oferecidas 50 vagas em cada uma das edições Panamá, Angola e México. Requisitos: docentes da educação básica pública ou discentes de licenciaturas públicas a partir do 5º semestre. Atividades incluem estudo, eventos científicos e visitas a escolas, locais históricos e museus. Inscrições encerradas em 22 de maio de 2026.",
+      "principais_requisitos": [
+        "Docentes da educação básica pública pretas, pardas ou quilombolas",
+        "Discentes pretas, pardas ou quilombolas matriculados a partir do 5º semestre de licenciaturas em IES públicas",
+        "Estudo de curta duração no exterior (Panamá, Angola ou México)",
+        "Desenvolvimento de ações como eventos científicos e visitas guiadas",
+        "Respeito ao cronograma de inscrições e prazos"
+      ],
+      "tipo_edital": "instituicoes_federais",
+      "data_coleta": "2026-12-04T07:05:07",
+      "data_analise": "2026-11-25T12:36:04"
+    },
+    {
+      "id": 30,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa de Desenvolvimento da Pós-Graduação (PDPG) – Formação Profissional de Nutricionistas",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/programa-de-desenvolvimento-da-pos-graduacao-pdpg-formacao-profissional-de-nutricionistas",
+      "prazo_inscricao": "18 de setembro de 2026",
+      "valor": "não informado",
+      "objeto": "O edital financia a oferta de turmas de mestrado profissional em pós-graduação stricto sensu para qualificar nutricionistas e apoiar o desenvolvimento de soluções técnico-científicas, inovação e políticas públicas em saúde, alimentação e nutrição. Destina recursos para projetos acadêmico-profissionais, pesquisa aplicada e inovação.",
+      "publico_alvo": "coordenadores, docentes ou colaboradores de programas de pós-graduação stricto sensu (mestrado profissional) recomendados pela CAPES, com vínculo formal à instituição de ensino, título de doutor e que desenvolvam projetos voltados à formação de nutricionistas",
+      "resumo": "O edital destina recursos para a formação de nutricionistas por meio de turmas de mestrado profissional em pós-graduação stricto sensu. Só podem participar coordenadores, docentes ou colaboradores de PPGs recomendados pela CAPES, com vínculo institucional e título de doutor. As propostas devem ser submetidas até 18 de setembro de 2026. O programa visa reduzir desigualdades regionais e fortalecer políticas públicas em saúde e alimentação.",
+      "principais_requisitos": [
+        "ser coordenador, docente ou colaborador de PPG stricto sensu recomendado pela CAPES",
+        "ter currículo Lattes atualizado (máx. 6 meses)",
+        "possuir vínculo formal com a instituição de ensino",
+        "possuir título de doutor(a)",
+        "estar vinculado a PPG com infraestrutura adequada",
+        "destinar vagas exclusivamente a nutricionistas inscritos nos CRNs"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:04:34",
+      "data_analise": "2026-11-25T12:35:29"
+    },
+    {
+      "id": 29,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa CAPES/CLIMAT-AMSUD",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-climat-amsud",
+      "prazo_inscricao": "29/10/2026 17h",
+      "valor": "não informado",
+      "objeto": "Seleção de até 15 projetos conjuntos de pesquisa para cooperação acadêmica entre instituições brasileiras, francesas e da América do Sul. O programa visa aprofundar a cooperação e a mobilidade de professores, pesquisadores e estudantes.",
+      "publico_alvo": "Pesquisadores e educadores de instituições de ensino superior brasileiras, francesas e dos países da América do Sul, incluindo jovens pesquisadores e docentes com doutorado.",
+      "resumo": "O edital CAPES/CLIMAT-AMSUD financia até 15 projetos conjuntos de pesquisa entre instituições brasileiras, francesas e da América do Sul. Oferece bolsas de estudo, auxílios e missões de trabalho para professores, pesquisadores e estudantes de pós‑graduação. As inscrições devem ser feitas até 29 de outubro de 2026 e são restritas a pesquisadores com doutorado.",
+      "principais_requisitos": [
+        "Doutor com título há ≥5 anos",
+        "Proposta com plano de ações conjuntas",
+        "Inscrição via CAPES (Brasil) e via proponente no exterior",
+        "Proficiência linguística C1/DALF ou B2/DELF",
+        "Limite de 1 missão de trabalho por ano (exceção ao coordenador)"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:04:02",
+      "data_analise": "2026-11-25T12:34:41"
+    },
+    {
+      "id": 28,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa CAPES/STIC-AMSUD",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-stic-amsud-capes",
+      "prazo_inscricao": "não informado",
+      "valor": "não informado",
+      "objeto": "Financia projetos conjuntos de pesquisa em ciência e tecnologia, com foco em cooperação regional entre instituições brasileiras, francesas e dos países da América do Sul, especialmente nas tecnologias de informação e comunicação. Os projetos têm duração de dois anos e envolvem pelo menos dois países da região sul-americana e uma equipe de cientistas franceses.",
+      "publico_alvo": "Coordenadores brasileiros e internacionais de instituições de ensino superior ou pesquisa, e equipes de cientistas (professores, pesquisadores e estudantes de pós-graduação) vinculadas a tais instituições, com participação de pelo menos dois países da América do Sul e ao menos uma equipe francesa.",
+      "resumo": "O edital destina recursos a projetos conjuntos de pesquisa em TIC entre instituições brasileiras, francesas e dos países da América do Sul. Os projetos duram 2 anos, envolvem pelo menos dois países sul‑americanos e uma equipe francesa, e incluem missões de trabalho e bolsas de estudo. As inscrições são gratuitas e feitas exclusivamente pela internet, com prazo ainda não especificado.",
+      "principais_requisitos": [
+        "Projeto com duração de 2 anos, improrrogáveis",
+        "Participação de pelo menos dois países da América do Sul e uma equipe francesa",
+        "Proposta apresentada pelos coordenadores brasileiro e internacional",
+        "De 2 a 4 missões de trabalho (7‑10 dias), sendo 1 obrigatória do coordenador e 1 da pesquisadora",
+        "Máximo de uma missão por ano por membro, sem missões consecutivas (exceção ao coordenador)",
+        "Inclusão de atividades de pesquisa, mobilidade e equilíbrio de gênero"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:03:30",
+      "data_analise": "2026-11-25T12:34:00"
+    },
+    {
+      "id": 27,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa CAPES/MATH-AMSUD",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-math-amsud",
+      "prazo_inscricao": "não informado",
+      "valor": "não informado",
+      "objeto": "Financia projetos conjuntos de pesquisa em matemática entre a França e pelo menos dois países sul‑americanos. Os projetos têm duração de dois anos e visam fortalecer redes de investigação e cooperação regional.",
+      "publico_alvo": "Coordenadores de projetos de pesquisa em matemática, incluindo instituições e pesquisadores brasileiros e estrangeiros.",
+      "resumo": "O edital destina‑se a financiar projetos conjuntos de pesquisa em matemática entre a França e pelo menos dois países sul‑americanos. Os projetos duram 2 anos, envolvem equipes brasileiras e estrangeiras, e recebem até 5 propostas. As inscrições são gratuitas e feitas pela internet, com prazo ainda não informado. Bolsas e auxílios cobrem deslocamento, saúde e diárias para pesquisadores.",
+      "principais_requisitos": [
+        "Projeto com duração de 2 anos improrrogável",
+        "Participação de pelo menos dois países sul‑americanos e equipe francesa",
+        "Coordenador brasileiro com vínculo permanente ativo",
+        "Missões de 7 a 10 dias, 2 a 4 no total, 1 obrigatória pelo coordenador",
+        "Apresentação da proposta exclusivamente pela internet",
+        "Inscrições gratuitas via formulário CAPES"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:03:00",
+      "data_analise": "2026-11-25T12:33:21"
+    },
+    {
+      "id": 26,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa CAPES/AUGM",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-capes-augm",
+      "prazo_inscricao": "02/07/2026",
+      "valor": "não informado",
+      "objeto": "Seleção de projetos conjuntos de pesquisa para fomentar a pesquisa e a formação de recursos humanos de alto nível mediante intercâmbio científico e mobilidade acadêmica entre IES brasileiras e universidades da AUGM.",
+      "publico_alvo": "Proponentes que sejam IES brasileiras ou universidades membros da AUGM",
+      "resumo": "O edital CAPES/AUGM seleciona projetos conjuntos de pesquisa entre IES brasileiras e universidades da AUGM, oferecendo bolsas e benefícios para mobilidade e intercâmbio científico. As inscrições devem ser feitas online até 02/07/2026, obedecendo normas e documentos exigidos. O financiamento máximo dura até 4 anos.",
+      "principais_requisitos": [
+        "Respeitar o Regulamento Geral para Projetos Internacionais e o Regulamento para Bolsas no Exterior",
+        "Apresentar a proposta pelo formulário online https://inscricao.capes.gov.br",
+        "Redigir a proposta em português (pt-BR) ou espanhol",
+        "Incluir a documentação discriminada no edital",
+        "Cumprir todas as condições de participação estipuladas no edital",
+        "Enviar a proposta dentro dos prazos estabelecidos no cronograma"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:02:52",
+      "data_analise": "2026-11-25T12:32:44"
+    },
+    {
+      "id": 25,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa CAPES/Brafitec",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-capes-brafitec",
+      "prazo_inscricao": "08/07/2026 17h",
+      "valor": "não informado",
+      "objeto": "Seleciona até 25 projetos de parceria para formação de recursos humanos de alto nível por meio de intercâmbio científico e acadêmico entre instituições brasileiras e estrangeiras, focando em pesquisa de engenharia de graduação. Financia projetos de 2 anos, prorrogáveis por 2 anos, com bolsas, deslocamento, diárias e material de consumo.",
+      "publico_alvo": "Docentes, pesquisadores ou discentes que sejam doutores há ao menos 5 anos e proponentes de projetos nas instituições brasileiras e no exterior.",
+      "resumo": "O edital CAPES/Brafitec seleciona até 25 projetos de parceria entre instituições brasileiras e estrangeiras para formação de recursos humanos de alto nível em engenharia de graduação, com duração de 2 anos (prorrogáveis 2). Financia bolsas, deslocamento, diárias e material de consumo, com requisitos de doutorado e submissão de proposta até 08/07/2026.",
+      "principais_requisitos": [
+        "Doutor há ao menos 5 anos na data do encerramento das inscrições",
+        "Proposta com plano de ações conjuntas e programação de formação de recursos",
+        "Inscrição eletrônica via plataforma e envio de documentos PDF ≤5 MB",
+        "Não acumular bolsa da mesma finalidade concedida por agências nacionais ou internacionais",
+        "Estudantes/pesquisadores que já usufruíram da bolsa no exterior não poderão ser contemplados novamente",
+        "Proponente no Brasil e no exterior devem seguir prazos e formas estabelecidos no edital"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:02:13",
+      "data_analise": "2026-11-25T12:31:54"
+    },
+    {
+      "id": 24,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa Cátedra Maison du Brésil",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-catedra-maison-du-bresil",
+      "prazo_inscricao": "03 de julho de 2026",
+      "valor": "não informado",
+      "objeto": "O programa financia bolsistas da Cátedra para fortalecer cooperações científicas Brasil‑França. Também promove a formação doutoral e projetos de pesquisa conjuntos.",
+      "publico_alvo": "bolsistas da modalidade Cátedra",
+      "resumo": "Edital CAPES 18/2026 seleciona bolsistas da Cátedra Maison du Brésil para cooperação Brasil‑França. Dura 2 anos, com possibilidade de recondução. Benefícios incluem mensalidade, deslocamento, instalação, saúde e adicional. Inscrições até 03 de julho de 2026. Resultado final divulgado em outubro de 2026.",
+      "principais_requisitos": [
+        "Análise de Currículo, Declaração de Interesse e Plano de Trabalho",
+        "Duração de 2 anos com recondução única",
+        "Ser bolsista da modalidade Cátedra",
+        "Instituição brasileira ou estrangeira cadastrada no sistema CAPES",
+        "Inscrição até 03 de julho de 2026"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:01:58",
+      "data_analise": "2026-11-25T12:30:38"
+    },
+    {
+      "id": 23,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa AURORA - Continuidade da Trajetória de Mães Cientistas",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/programa-aurora",
+      "prazo_inscricao": "não informado",
+      "valor": "não informado",
+      "objeto": "Financia apoio acadêmico-científico a professoras gestantes ou mães de crianças de até dois anos, vinculadas a programas de pós-graduação stricto sensu recomendados pela CAPES, para garantir a continuidade de suas atividades de pesquisa e ensino. O programa ainda promove a equidade de gênero e a permanência das mulheres na ciência.",
+      "publico_alvo": "Professoras gestantes ou mães de crianças de até dois anos, vinculadas a programas de pós-graduação stricto sensu recomendados pela CAPES",
+      "resumo": "O edital destina apoio a professoras gestantes ou mães de crianças de até 2 anos vinculadas a pós-graduação recomendada pela CAPES. O programa financia a continuidade da pesquisa e ensino durante a gestação e pós-licença. As inscrições foram encerradas por falta de recursos orçamentários. O resultado final do 1º ciclo indica 201 propostas aprovadas.",
+      "principais_requisitos": [
+        "Ser professora gestante ou mãe de criança de até 2 anos",
+        "Vincular-se a programa de pós-graduação stricto sensu recomendado pela CAPES",
+        "Estar em fase de gestação ou pós-licença-maternidade",
+        "Participar da chamada pública com critérios definidos",
+        "Apresentar recurso dentro de 3 dias úteis caso seja não recomendada"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:01:49",
+      "data_analise": "2026-11-25T12:29:51"
+    },
+    {
+      "id": 21,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Política de Novação para Bolsistas e Ex-bolsistas no Exterior",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
+      "prazo_inscricao": "15/07/2026",
+      "valor": "não informado",
+      "objeto": "Financia a novação da obrigação de retorno e permanência no Brasil de bolsistas e ex-bolsistas no exterior. O objetivo é garantir sua continuidade na educação, pesquisa e inovação.",
+      "publico_alvo": "bolsistas e ex-bolsistas, incluindo os residentes no exterior",
+      "resumo": "O edital CAPES financia a novação da obrigação de retorno e permanência no Brasil de bolsistas e ex-bolsistas. As inscrições são feitas exclusivamente online, com formulário e documentos PDF até 15/07/2026. O público-alvo são bolsistas e ex-bolsistas, sem previsão de participação de ONGs.",
+      "principais_requisitos": [
+        "Formulário on-line em português",
+        "Documentos PDF ≤5 MB",
+        "Anexar documentos obrigatórios",
+        "Preencher modelo atualizado na CAPES",
+        "Envio exclusivo pela internet"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:01:19",
+      "data_analise": "2026-11-25T12:28:28"
+    },
+    {
+      "id": 20,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Pé-de-meia Licenciaturas",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+      "prazo_inscricao": "20/02/2026 a 19/12/2026",
+      "valor": "R$ 700,00; R$ 350,00",
+      "objeto": "Financia bolsas mensais e incentivo à docência para estudantes de licenciatura que se dedicam integralmente ao curso e à docência. O objetivo é reduzir a evasão e melhorar a educação básica.",
+      "publico_alvo": "Estudantes que obtiveram alto desempenho no Exame Nacional do Ensino Médio (Enem) e que ingressaram em cursos de licenciatura presenciais por meio do SiSU, Prouni ou Fies.",
+      "resumo": "O edital financia bolsas mensais de R$ 700,00 e incentivo de R$ 350,00 para estudantes de licenciatura que se destacam no Enem e ingressam por SiSU, Prouni ou Fies. As inscrições ficam abertas de 20/02/2026 a 19/12/2026. O programa visa reduzir evasão e incentivar a docência na educação básica.",
+      "principais_requisitos": [
+        "Alto desempenho no Enem",
+        "Ingresso em curso de licenciatura presencial via SiSU, Prouni ou Fies",
+        "Cadastro de currículo e pré-inscrição na Plataforma Freire",
+        "Ativar conta poupança social no Banco do Brasil",
+        "Completar curso e exercer docência na rede pública básica"
+      ],
+      "tipo_edital": "instituicoes_federais",
+      "data_coleta": "2026-12-04T07:01:10",
+      "data_analise": "2026-11-25T12:27:52"
+    },
+    {
+      "id": 19,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa CAPES/Purdue para Projetos Conjuntos de Pesquisa",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-purdue-para-projetos-conjuntos-de-pesquisa",
+      "prazo_inscricao": "10 de junho de 2026",
+      "valor": "não informado",
+      "objeto": "Selecionar projetos conjuntos de pesquisa desenvolvidos por grupos brasileiros e estadunidenses vinculados a instituições de ensino superior. O objetivo é apoiar e fomentar o intercâmbio científico entre os grupos.",
+      "publico_alvo": "grupos de pesquisa brasileiros e estadunidenses vinculados a instituições de ensino superior ou de pesquisa",
+      "resumo": "O edital CAPES/Purdue destina-se à seleção de projetos de pesquisa conjunta entre instituições brasileiras e a Universidade de Purdue. Financia bolsas de doutorado sanduíche e pós-doutorado, com recursos por até 4 anos. As inscrições encerram em 10 de junho de 2026 e são feitas exclusivamente online. Só o coordenador pode inscrever os candidatos.",
+      "principais_requisitos": [
+        "Projeto conjunto de pesquisa desenvolvido por grupos brasileiros e estadunidenses vinculados a instituições de ensino superior ou de pesquisa",
+        "Duração máxima de financiamento: 4 anos",
+        "Missões de trabalho com duração entre 7 e 10 dias",
+        "Documentação obrigatória anexada eletronicamente ao formulário de inscrição",
+        "Inscrição gratuita via internet, preenchimento do formulário",
+        "Somente o coordenador do projeto pode realizar a inscrição dos candidatos"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:01:01",
+      "data_analise": "2026-11-25T12:27:20"
+    },
+    {
+      "id": 18,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa Rede de Pesquisa e Desenvolvimento da Amazônia Legal",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-amazonia-legal",
+      "prazo_inscricao": "02 de outubro de 2026",
+      "valor": "R$ 114.861.794,40",
+      "objeto": "Financia o desenvolvimento de programas de pós‑graduação na Amazônia Legal, reduzindo assimetrias regionais e apoiando a formação, fixação e internacionalização de recursos humanos de alto nível para pesquisa, inovação e produção científica. O programa também promove redes de colaboração e a interiorização da pós‑graduação.",
+      "publico_alvo": "Dirigentes de Fundação Estadual de Amparo à Pesquisa (FAP) vinculadas ao CONFAP",
+      "resumo": "O edital destina recursos da CAPES para apoiar programas de pós‑graduação na Amazônia Legal. Financia até 36 projetos, com contrapartida mínima de 20% da FAP. Os proponentes devem ser dirigentes de FAP vinculadas ao CONFAP. As propostas devem estar alinhadas a eixos estratégicos e ser submetidas até 02/10/2026. O objetivo é reduzir assimetrias regionais, formar recursos humanos de alto nível e promover pesquisa e inovação sustentável.",
+      "principais_requisitos": [
+        "Dirigente de FAP vinculada ao CONFAP",
+        "Alinhamento a um ou mais eixos estratégicos",
+        "Contrapartida mínima de 20% do valor da CAPES",
+        "Submissão via SICAPES até 17h de 02 de outubro de 2026",
+        "Máximo de 36 projetos financiados"
+      ],
+      "tipo_edital": "instituicoes_federais",
+      "data_coleta": "2026-12-04T07:00:52",
+      "data_analise": "2026-11-25T12:26:49"
+    },
+    {
+      "id": 17,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa CAPES/Cofecub",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/cofecub",
+      "prazo_inscricao": "29 de maio de 2026",
+      "valor": "não informado",
+      "objeto": "Seleciona projetos conjuntos de pesquisa Brasil‑França para fomentar a pesquisa e a formação de recursos humanos de alto nível por meio de intercâmbio científico e mobilidade acadêmica entre instituições brasileiras e instituições francesas. O apoio será concedido por meio de bolsas e benefícios para doutorado sanduíche, pós‑doutorado, professor visitante júnior e sênior.",
+      "publico_alvo": "candidatos e beneficiários de projetos de pesquisa Brasil‑França vinculados a instituições de ensino superior ou de pesquisa brasileiras e instituições similares na França",
+      "resumo": "Edital CAPES/Cofecub seleciona projetos conjuntos Brasil‑França para apoiar pesquisa e formação de recursos humanos de alto nível. Oferece bolsas e benefícios como auxílio deslocamento, seguro saúde, diárias e mensalidade. Requer registro no ORCID e inscrição via internet até 29/05/2026. Destina‑se a instituições de ensino superior e pesquisa.",
+      "principais_requisitos": [
+        "Registro obrigatório no ORCID",
+        "Projeto conjunto Brasil‑França",
+        "Duração máxima de financiamento: 4 anos",
+        "Inscrição exclusivamente pela internet",
+        "Formulário online e documentos obrigatórios",
+        "Inscrição gratuita"
+      ],
+      "tipo_edital": "instituicoes_federais",
+      "data_coleta": "2026-12-04T07:00:42",
+      "data_analise": "2026-11-25T12:26:11"
+    },
+    {
+      "id": 16,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Probral",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/probral",
+      "prazo_inscricao": "28 de maio de 2026",
+      "valor": "não informado",
+      "objeto": "Financia projetos conjuntos de pesquisa que fomentam o intercâmbio científico entre grupos de pesquisa brasileiros e alemães. O objetivo é o desenvolvimento e a publicação de pesquisas de maior impacto acadêmico.",
+      "publico_alvo": "Docentes, pesquisadores e discentes de pós‑graduação (pós‑doutorado e doutorado) vinculados a instituições de ensino superior brasileiras e alemãs.",
+      "resumo": "Edital CAPES/DAAD Probral financia projetos conjuntos de pesquisa entre instituições brasileiras e alemãs. Destina bolsas de doutorado‑sanduíche (6‑10 meses) e pós‑doutorado (3‑10 meses). Inscrições abertas até 28 de maio de 2026, com prazo de 90 dias para cadastro das missões. Resultados divulgados até 31 de dezembro de 2026 e início das atividades em janeiro de 2027.",
+      "principais_requisitos": [
+        "Projeto conjunto Brasil‑Alemanha",
+        "Inscrição exclusivamente online via formulário CAPES",
+        "Envio simultâneo ao Brasil (CAPES) e à Alemanha (DAAD)",
+        "Prazo mínimo de 90 dias para cadastro após a Missão de Estudos",
+        "Duração do projeto: 2 anos, renovável por até 2 anos",
+        "Documentação obrigatória e aceitação das normas do edital"
+      ],
+      "tipo_edital": "instituicoes_federais",
+      "data_coleta": "2026-12-04T07:00:32",
+      "data_analise": "2026-11-25T12:25:24"
+    },
+    {
+      "id": 15,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Prêmio CAPES de Tese",
+      "link": "https://www.gov.br/capes/pt-br/assuntos/premios/premio-capes-de-tese",
+      "prazo_inscricao": "não informado",
+      "valor": "não informado",
+      "objeto": "Premiar as melhores teses de conclusão de doutorado defendidas em programas de pós-graduação brasileiros.",
+      "publico_alvo": "candidatos que defendam teses de doutorado em programas de pós-graduação brasileiros",
+      "resumo": "O edital premia as melhores teses de doutorado defendidas em programas de pós-graduação brasileiros, reconhecendo originalidade, relevância e valor educacional. A data de publicação é 10/03/2021, com última atualização em 23/11/2026. Não há prazo de inscrição informado. A participação é restrita a indivíduos, não a ONGs.",
+      "principais_requisitos": [
+        "Tese de conclusão de doutorado",
+        "Defesa em programa de pós-graduação stricto sensu no Brasil",
+        "Originalidade do trabalho",
+        "Relevância para desenvolvimento científico, tecnológico, cultural, social e de inovação",
+        "Valor agregado ao sistema educacional"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:00:19",
+      "data_analise": "2026-11-25T12:24:48"
+    },
+    {
+      "id": 14,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa CAPES/MES-CUBA - Docentes",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-docentes",
+      "prazo_inscricao": "Até às 17h do dia 03 de julho de 2026",
+      "valor": "não informado",
+      "objeto": "Financia bolsas de estudo para o intercâmbio de professores cubanos no Brasil, nas modalidades doutorado-sanduíche ou pós-doutorado. O objetivo é qualificar professores e pesquisadores cubanos em programas de pós-graduação reconhecidos pela Capes.",
+      "publico_alvo": "candidatos e beneficiários dos programas de fomento da Diretoria de Relações Internacionais",
+      "resumo": "O edital destina bolsas de estudo para professores cubanos, nas modalidades doutorado-sanduíche ou pós-doutorado, com o objetivo de qualificar recursos humanos de alto nível. As inscrições são gratuitas e devem ser feitas até 3 de julho de 2026, mediante formulário online e envio de documentos. A CAPES exige registro no ORCID para todos os candidatos e beneficiários.",
+      "principais_requisitos": [
+        "registro no ORCID",
+        "preenchimento do formulário de inscrição online",
+        "envio da documentação obrigatória"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:00:15",
+      "data_analise": "2026-11-25T12:24:08"
+    },
+    {
+      "id": 13,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa Capes/MES-Cuba - Projetos",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
+      "prazo_inscricao": "12 de junho de 2026",
+      "valor": "não informado",
+      "objeto": "Financia projetos conjuntos de pesquisa entre grupos brasileiros e cubanos, visando o intercâmbio científico e o desenvolvimento entre os países. O apoio cobre deslocamento, diárias, bolsas e demais benefícios para pesquisadores e discentes.",
+      "publico_alvo": "coordenadores de projetos, pesquisadores e beneficiários ativos vinculados a instituições de ensino superior ou de pesquisa, brasileiros ou cubanos",
+      "resumo": "O edital destina recursos para projetos conjuntos de pesquisa entre Brasil e Cuba, com duração de 2 anos. Financia viagens, diárias, bolsas e demais benefícios para pesquisadores e discentes. Inscrições são gratuitas, feitas online até 12 de junho de 2026. É necessário registrar todos os participantes no ORCID. O programa visa promover o intercâmbio científico entre os dois países.",
+      "principais_requisitos": [
+        "registro no ORCID para candidatos e beneficiários",
+        "grupos de pesquisa brasileiros e cubanos vinculados a IES ou de pesquisa",
+        "duração do projeto de 2 anos, prorrogável por igual período",
+        "missão de 7 a 10 dias",
+        "bolsa para deslocamento de discentes",
+        "inscrição via formulário online e envio de documentos conforme edital"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T07:00:05",
+      "data_analise": "2026-11-25T12:23:29"
+    },
+    {
+      "id": 12,
+      "orgao": "CAPES",
+      "titulo": "Edital aberto: Programa Cátedra Jorge Amado",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
+      "prazo_inscricao": "30 de dezembro de 2026",
+      "valor": "até R$ 959.131,11",
+      "objeto": "Financia bolsistas nas modalidades Cátedra e Professor Visitante no Brasil para promover cooperação acadêmica entre Cuba e Brasil e aprofundar conhecimento sobre o Brasil em Cuba.",
+      "publico_alvo": "bolsistas e docentes/pesquisadores brasileiros de alto nível vinculados a instituições de ensino superior ou centros de pesquisa",
+      "resumo": "O edital financia bolsas de pesquisa e docência para colaborar entre Cuba e Brasil, com duração de 6 a 12 meses. O prazo para inscrição vai até 30 de dezembro de 2026. Bolsistas recebem mensalidade, deslocamento, instalação, saúde e demais benefícios. É necessário enviar proposta finalizada e relatório final em 60 dias. A participação de ONGs não é prevista.",
+      "principais_requisitos": [
+        "Propostas devem estar finalizadas até 30 de dezembro de 2026",
+        "Relatório final a ser enviado em até 60 dias",
+        "Início das atividades dentro de até 60 dias após a bolsa",
+        "Chegada ao Brasil com recursos próprios para garantir acesso aos recursos",
+        "Cumprimento dos prazos de envio de documentos, sob risco de suspensão",
+        "Implementação da bolsa dentro dos prazos e critérios do edital"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T06:59:54",
+      "data_analise": "2026-11-25T12:22:41"
+    },
+    {
+      "id": 11,
+      "orgao": "FAPES",
+      "titulo": "EDITAL FAPES Nº 10/2026 - DR. EMPREENDEDOR CAPIXABA",
+      "link": "https://fapes.es.gov.br/media/Portif%C3%B3lios/edital_fapes_no_10-2026_-_dr-_empreendedor_capixaba_-_1a_alteracao_.pdf?v=1791989790000",
+      "prazo_inscricao": "não informado",
+      "valor": "não informado",
+      "objeto": "Fomentar projetos de pesquisa e desenvolvimento de produtos (bens e serviços) ou processos inovadores, conduzidos por doutores, para criar ou fortalecer micro e pequenas empresas de base tecnológica no Espírito Santo.",
+      "publico_alvo": "Pessoas físicas com titulação de Doutorado, apoiadas por Instituições de Ensino Superior ou Pesquisa (IES/P) ou Instituições Científicas, Tecnológicas e de Inovação (ICTs), públicas ou privadas, sediadas no Espírito Santo.",
+      "resumo": "O edital da FAPES apoia doutores com projetos de pesquisa e desenvolvimento de produtos ou processos inovadores. O objetivo é criar ou fortalecer micro e pequenas empresas de base tecnológica no Espírito Santo. Podem participar pessoas físicas com doutorado, apoiadas por instituições de ensino ou pesquisa. Não há informação clara sobre prazos e valores no texto disponível.",
+      "principais_requisitos": [
+        "Titulação de Doutorado",
+        "Apoio por IES/P ou ICTs pública ou privada sediada no Espírito Santo",
+        "Prazo de execução de 24 meses",
+        "Contrapartida financeira de 5% da empresa",
+        "Projeto de pesquisa e desenvolvimento de produtos ou processos inovadores"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T06:59:34",
+      "data_analise": "2026-11-25T12:21:46"
+    },
+    {
+      "id": 10,
+      "orgao": "FAPES",
+      "titulo": "EDITAL FAPES Nº 29/2026 - INOVAJR",
+      "link": "https://fapes.es.gov.br/media/Editais/edital_fapes_n_29-2026_-_programa_inovajr_-_lancamento.pdf?v=1793993618000",
+      "prazo_inscricao": "não informado",
+      "valor": "R$3,943 milhões",
+      "objeto": "Financia o desenvolvimento de soluções tecnológicas para desafios prioritários do Espírito Santo. Apoia a criação e teste de protótipos por equipes de professores e estudantes.",
+      "publico_alvo": "Instituições de ensino superior (públicas ou privadas) e de pesquisa do governo do ES; instituições de ensino médio ou profissional técnico (públicas ou privadas); professores e estudantes regularmente matriculados.",
+      "resumo": "O edital InovaJr destina recursos para desenvolver soluções tecnológicas de desafios do Espírito Santo. Apoia desafios propostos por instituições de ensino superior ou pesquisa e propostas de solução por escolas médio ou técnico. Financia até R$10 mil por desafio e por solução, com possibilidade de bolsas. Execução limitada a 8 meses e inscrições abertas enquanto o prazo de submissão não expirar.",
+      "principais_requisitos": [
+        "Vínculo estatutário ou temporário com prazo remanescente",
+        "Tutor ou coordenador da equipe",
+        "Equipe com 3 a 5 estudantes matriculados",
+        "Viabilidade de execução dentro do prazo e recursos",
+        "Conta bancária informada à Fapes"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T06:59:25",
+      "data_analise": "2026-11-25T12:19:53"
+    },
+    {
+      "id": 9,
+      "orgao": "FAPES",
+      "titulo": "EDITAL FAPES Nº 28/2026 - ELAS INOVAM",
+      "link": "https://fapes.es.gov.br/media/Editais/edital_fapes_n_28-2026_-_elas_inovam_-lancamento.pdf?v=1794337738000",
+      "prazo_inscricao": "não informado",
+      "valor": "até R$ 3,204 milhões (três milhões, duzentos e quatro mil reais)",
+      "objeto": "Apoiar soluções inovadoras e negócios liderados por mulheres no Espírito Santo, por meio de subvenção econômica, bolsa e oficinas e mentorias em parceria com o Sebrae-ES.",
+      "publico_alvo": "Mulheres com 18 anos ou mais, residentes no Espírito Santo, que sejam ou constituam uma empresa beneficiária (CNPJ) para contratação.",
+      "resumo": "O Edital FAPES 28/2026 Elas Inovam apoia negócios inovadores liderados por mulheres no Espírito Santo. Oferece subvenção econômica, bolsas e mentorias em parceria com o Sebrae-ES, divididos em dois ciclos: Ideação (até R$ 30 mil) e Consolidação (até R$ 50 mil). Podem participar mulheres maiores de 18 anos residentes no estado, mediante empresa (CNPJ).",
+      "principais_requisitos": [
+        "Mulher com 18 anos ou mais",
+        "Residente no Espírito Santo",
+        "Ser representante legal da empresa beneficiária",
+        "Empresa pode ser constituída após seleção (prazo de 20 dias)",
+        "Contrapartida financeira de 5% da subvenção"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T06:59:19",
+      "data_analise": "2026-11-25T12:19:24"
+    },
+    {
+      "id": 8,
+      "orgao": "CNPq",
+      "titulo": "Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+      "prazo_inscricao": "07/01/2027",
+      "valor": "R$425.438.160,00",
+      "objeto": "Conceder bolsas nas modalidades Produtividade em Desenvolvimento Tecnológico e Extensão Inovadora (DT), Produtividade em Pesquisa (PQ) e Produtividade em Pesquisa Sênior (PQ-Sr).",
+      "publico_alvo": "Pesquisadores que se destaquem entre seus pares, com produção científica, tecnológica e de inovação de destaque.",
+      "resumo": "A Chamada CNPq nº 33/2026 concede bolsas de produtividade nas modalidades DT, PQ e PQ-Sr. Podem participar pesquisadores com produção destacada em ciência, tecnologia e inovação. As inscrições vão de 07/10/2026 a 07/01/2027. O valor global estimado é de R$425.438.160,00 para a Linha 1.",
+      "principais_requisitos": [
+        "Pesquisador com destaque na área de atuação",
+        "Produção científica, tecnológica e de inovação de destaque",
+        "Enquadramento nas linhas DT, PQ ou PQ-Sr",
+        "Submissão na Plataforma Integrada Carlos Chagas",
+        "Atender aos requisitos mínimos de elegibilidade do Anexo I"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T06:59:07",
+      "data_analise": "2026-11-25T12:18:10"
+    },
+    {
+      "id": 7,
+      "orgao": "CNPq",
+      "titulo": "Chamada Pública MCTI/CNPq/ANR N° 32/2026",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+      "prazo_inscricao": "31/03/2027",
+      "valor": "até R$ 6.000.000,00",
+      "objeto": "Selecionar até 4 projetos de pesquisa conjuntos Brasil‑França que contribuam para o desenvolvimento científico, tecnológico e de inovação do país. Financiamento de recursos para as equipes brasileiras e francesas.",
+      "publico_alvo": "pessoas interessadas, especialmente grupos de pesquisa brasileiros e franceses",
+      "resumo": "A chamada CNPq/ANR 32/2026 seleciona até 4 projetos conjuntos Brasil‑França para pesquisa que avance ciência, tecnologia e inovação. O financiamento vai até R$ 6 milhões, sendo repartido entre as equipes dos dois países. Inscrições vão de 03/09/2026 a 31/03/2027. O prazo para envio das propostas é 31/03/2027. A avaliação ocorre de abril a setembro de 2027.",
+      "principais_requisitos": [
+        "Cumprir termos e condições da chamada e requisitos da ANR",
+        "Proposta dentro do prazo de submissão (03/09/2026 a 31/03/2027)",
+        "Adequação das áreas da proposta às áreas estratégicas da chamada",
+        "Elegibilidade do proponente, da equipe e da instituição de execução",
+        "Conformidade com requisitos específicos da ANR"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T06:58:47",
+      "data_analise": "2026-11-25T12:16:26"
+    },
+    {
+      "id": 6,
+      "orgao": "CNPq",
+      "titulo": "Chamada CNPq Nº 34/2026 - Auxílio à Promoção de Eventos Científicos, Tecnológicos e/ou de Inovação - ARC",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
+      "prazo_inscricao": "04/12/2026",
+      "valor": "não informado",
+      "objeto": "apoiar a realização no Brasil de eventos de grande porte, de abrangência mundial, internacional ou nacional, relacionados a ciência, tecnologia e inovação, tais como encontros, congressos e outros similares que visem contribuir significativamente para o desenvolvimento científico e tecnológico e a inovação do País.",
+      "publico_alvo": "pesquisadores, sociedades ou associações científicas e/ou tecnológicas, e organizações não governamentais",
+      "resumo": "A CNPq chama pesquisadores e organizações a financiar eventos científicos, tecnológicos ou de inovação de grande porte no Brasil. As propostas devem estar nas linhas de eventos mundiais ou nacionais/internacionais, com histórico de realização e atender critérios de elegibilidade. O valor máximo é 15% do valor solicitado, com contrapartida obrigatória. As inscrições vão de 14/10/2026 a 04/12/2026.",
+      "principais_requisitos": [
+        "Evento enquadrado em Linha 1 (Mundial) ou Linha 2 (Nacional/Internacional)",
+        "Histórico de realização ≥5 anos (ou ≥10 anos) e promovido por sociedade/associação científica ou tecnológica",
+        "Proposta dentro do prazo 14/10/2026 a 04/12/2026",
+        "Cumprimento dos critérios de elegibilidade e não ter recebido auxílio CNPq nesta chamada",
+        "Financiamento máximo de 15% do valor solicitado com contrapartida equivalente",
+        "Prazo de execução máximo de 5 anos e relatório de execução em até 60 dias"
+      ],
+      "tipo_edital": "ongs",
+      "data_coleta": "2026-12-04T06:58:37",
+      "data_analise": "2026-11-25T12:15:40"
+    },
+    {
+      "id": 4,
+      "orgao": "CNPq",
+      "titulo": "Chamada CNPq/MIR Nº 23/2026 - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
+      "prazo_inscricao": "01/03/2027",
+      "valor": "R$ 400.000,00",
+      "objeto": "Fomentar a produção científica sobre a formação e reprodução das desigualdades étnico-raciais e suas implicações para ciência, educação e sociedade brasileiras. Financiar pesquisas que analisem, compreendam e produzam evidências sobre esses processos.",
+      "publico_alvo": "Doutores com currículo Lattes atualizado, vinculados à instituição de execução e que atuem como coordenadores do projeto",
+      "resumo": "O edital CNPq/MIR 23/2026 destina recursos para pesquisas sobre desigualdades étnico-raciais na ciência, educação e sociedade. O financiamento máximo por projeto é de R$ 400.000,00, com inscrições de 19/11/2026 a 01/03/2027. São elegíveis doutores com currículo Lattes atualizado, vinculados à instituição e que atuem como coordenadores. As propostas devem estar alinhadas a linhas temáticas sobre desigualdades na ciência, sociedade ou educação.",
+      "principais_requisitos": [
+        "Currículo Lattes atualizado",
+        "Título de Doutor",
+        "Ser coordenador do projeto",
+        "Vínculo formal com a instituição de execução"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T06:57:50",
+      "data_analise": "2026-11-25T12:13:51"
+    },
+    {
+      "id": 3,
+      "orgao": "CNPq",
+      "titulo": "Chamada Pública CNPq/CAPES Nº 30/2026 – Programa de Mestrado e Doutorado Acadêmico para Inovação – MAI/DAI",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
+      "prazo_inscricao": "19/08/2026 a 11/12/2026",
+      "valor": "R$ 62.440.000,00",
+      "objeto": "Financia bolsas de mestrado e doutorado para promover a formação de recursos humanos em nível de graduação e pós-graduação. O programa estimula pesquisas inovadoras em parceria com instituições e empresas.",
+      "publico_alvo": "estudantes de pós-graduação e instituições de ensino superior (ICTs) que desenvolvem projetos em parceria com empresas, órgãos governamentais ou entidades do terceiro setor",
+      "resumo": "O edital CNPq/CAPES 30/2026 destina recursos a bolsas de mestrado e doutorado para promover inovação em parceria com empresas, órgãos e entidades do terceiro setor. As propostas podem ser submetidas por Instituições Científicas, Tecnológicas e de Inovação (ICTs) em duas linhas de parceria. Os projetos têm duração máxima de 48 meses e devem contar com contrapartida mínima da Instituição Parceira. As inscrições ficam abertas de 19/08/2026 a 11/12/2026.",
+      "principais_requisitos": [
+        "ICTs devem possuir histórico de parcerias com empresas, órgãos ou entidades do terceiro setor (Linha 1 ou 2).",
+        "Proposta deve contar com orientador acadêmico e supervisor da Instituição Parceira.",
+        "Bolsistas de mestrado e doutorado devem estar matriculados regularmente em pós-graduação.",
+        "Bolsistas de iniciação tecnológica industrial devem estar matriculados em graduação e vinculados ao projeto.",
+        "Contrapartida mínima da Instituição Parceira deve ser comprovada, sendo ao menos 50% financeira para médias e grandes empresas."
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T06:57:40",
+      "data_analise": "2026-11-25T12:13:10"
+    },
+    {
+      "id": 2,
+      "orgao": "CNPq",
+      "titulo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 - Cooperação Brasil-Suécia",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
+      "prazo_inscricao": "12/03/2027",
+      "valor": "até R$ 1.500.000,00",
+      "objeto": "Selecionar candidatos para desenvolver parte de suas pesquisas doutorais ou projetos de pós-doutorado na Suécia em áreas consensuais entre CNPq, CISB e SAAB AB. O edital destina recursos a bolsas de pesquisa no exterior.",
+      "publico_alvo": "candidatos que desejam desenvolver parte de suas pesquisas doutorais ou projetos de pós-doutorado na Suécia",
+      "resumo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 abre inscrições de 11/11/2026 a 12/03/2027. Seleciona pesquisadores com doutorado ou pós-doutorado para desenvolver parte de suas pesquisas ou projetos de pós-doutorado na Suécia. O financiamento total pode chegar a R$ 1.500.000,00, destinados a bolsas de pós-doutorado no exterior (até 7) e de doutorado-sanduíche (até 3). As áreas prioritárias incluem redes de comunicação, sistemas autônomos, engenharia aeronáutica, propulsão, materiais e desempenho humano.",
+      "principais_requisitos": [
+        "Ser pesquisador com doutorado no exterior ou pós-doutorado",
+        "Desenvolver pesquisa ou projeto nas áreas consensuais entre CNPq, CISB e SAAB AB",
+        "Cumprir os critérios de elegibilidade previstos na RN 07/2018",
+        "Submeter proposta dentro do prazo de 11/11/2026 a 12/03/2027",
+        "Não enviar proposta fora do prazo, pois será indeferida"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-04T06:57:27",
+      "data_analise": "2026-11-25T12:12:23"
     },
     {
       "id": 45,
@@ -838,27 +1395,6 @@
       "data_analise": "2026-11-25T12:49:06"
     },
     {
-      "id": 43,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa de Apoio a Eventos no País para a Educação Básica (PAEP-EB)",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programa-de-apoio-a-eventos-no-pais-para-a-educacao-basica-paep-eb",
-      "prazo_inscricao": "04/11/2026",
-      "valor": "não informado",
-      "objeto": "Concede apoio financeiro para a realização de eventos de curta duração no país, de caráter acadêmico, científico, tecnológico ou de extensão universitária. O programa visa apoiar a produção e disseminação científica, melhorar a qualidade da produção acadêmica e fortalecer a cooperação na formação de professores da educação básica.",
-      "publico_alvo": "Pesquisadores, docentes e discentes de cursos de licenciatura e pós-graduação, e profissionais da rede pública de educação básica",
-      "resumo": "O edital oferece apoio financeiro a eventos de curta duração na educação básica. Participam pesquisadores, docentes, discentes e profissionais da rede pública de educação básica. As inscrições vão de 13/10/2026 a 04/11/2026. O prazo final para envio de propostas é 04/11/2026.",
-      "principais_requisitos": [
-        "Proponentes: pesquisadores, docentes, discentes ou profissionais da rede pública de educação básica",
-        "Evento: curta duração, acadêmico, científico, tecnológico ou de extensão universitária",
-        "Análise técnica e de mérito obrigatórias",
-        "Prazo de vigência e prestação de contas exigidos",
-        "Homologação e concessão de recursos financeiros conforme regulamento"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:25:37",
-      "data_analise": "2026-11-25T12:48:26"
-    },
-    {
       "id": 42,
       "orgao": "CAPES",
       "titulo": "Edital aberto: Estudo de Ingressantes das Licenciaturas - Edital CAPES/INEP nº 26/2026",
@@ -878,753 +1414,6 @@
       "tipo_edital": "instituicoes_federais",
       "data_coleta": "2026-11-25T14:25:27",
       "data_analise": "2026-11-25T12:47:44"
-    },
-    {
-      "id": 41,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa de Apoio a Eventos no País (PAEP)",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-no-pais/paep",
-      "prazo_inscricao": "10 de setembro a 20 de outubro de 2026",
-      "valor": "até R$ 30 milhões",
-      "objeto": "Financia a realização de eventos científicos e tecnológicos de curta duração, de abrangência nacional ou internacional, com relevância para a pós-graduação no Brasil. O apoio visa fortalecer a pós-graduação, promover a disseminação do conhecimento e incentivar cooperação entre instituições.",
-      "publico_alvo": "Instituições ou entidades que apresentem propostas, especialmente programas de pós-graduação, com participação de pelo menos três PPGs recomendados pela CAPES.",
-      "resumo": "O edital CAPES (Edital 25/2026) financia eventos científicos e tecnológicos de curta duração no Brasil, com abrangência nacional ou internacional. As inscrições vão de 10 de setembro a 20 de outubro de 2026. O apoio pode chegar a até R$ 30 milhões, distribuído conforme o porte do evento. O beneficiário deve envolver ao menos três PPGs da CAPES e prestar contas conforme as normas da CAPES.",
-      "principais_requisitos": [
-        "Evento de curta duração, nacional ou internacional, no Brasil, presencial ou semipresencial.",
-        "Realização entre 1º de fevereiro e 31 de dezembro de 2027.",
-        "Participação de, pelo menos, três Programas de Pós-Graduação recomendados pela CAPES.",
-        "Submissão exclusivamente pelo Sistema de Inscrições da CAPES.",
-        "Observância das normas de prestação de contas da CAPES (Portaria 37/2026, alterada).",
-        "Cumprimento dos requisitos da instituição ou entidade proponente estabelecidos no edital."
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:25:20",
-      "data_analise": "2026-11-25T12:47:00"
-    },
-    {
-      "id": 40,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Projetos de Cooperação entre Instituições para Qualificação de Profissionais de Nível Superior (PCI)",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
-      "prazo_inscricao": "não informado",
-      "valor": "não informado",
-      "objeto": "Financia projetos nacionais ou internacionais que implementam turmas temporárias de mestrado (Minter) e/ou doutorado (Dinter), acadêmicos ou profissionais, conduzidos por instituição promotora com programa de pós-graduação stricto sensu (PPG) nacional.",
-      "publico_alvo": "Programas promotores de mestrado e/ou doutorado, reconhecidos pelo CES/CNE e homologados pelo MEC, com nota mínima 4 (mestrado) ou 5 (doutorado) em ao menos uma Avaliação de Permanência.",
-      "resumo": "O edital da CAPES apoia projetos de cooperação entre instituições para qualificação de profissionais de nível superior. Financia turmas temporárias de mestrado e doutorado (Minter e Dinter) conduzidas por programas de pós-graduação stricto sensu. Os programas devem ter reconhecimento do MEC e notas mínimas em avaliação. As inscrições são feitas pela Plataforma Sucupira.",
-      "principais_requisitos": [
-        "Programa promotor reconhecido pelo CES/CNE e homologado pelo MEC",
-        "Nota mínima 4 (mestrado) ou 5 (doutorado) em ao menos uma Avaliação de Permanência",
-        "Apenas uma turma por nível (mestrado e/ou doutorado) concomitantemente",
-        "Solicitação inserida na Plataforma Sucupira pela Coordenação do Programa",
-        "Chancelado pela Pró-Reitoria de Pesquisa e Pós-Graduação ou órgão equivalente",
-        "Início da turma em até 24 meses após publicação do resultado aprovado pela Capes"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:25:08",
-      "data_analise": "2026-11-25T12:46:24"
-    },
-    {
-      "id": 39,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: CAPES/CNJ - Apoio a Pesquisas Judiciárias Constitucionais",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/capes-cnj-apoio-a-pesquisas-judiciarias-constitucionais",
-      "prazo_inscricao": "não informado",
-      "valor": "R$ 412.000,00",
-      "objeto": "O edital financia projetos de pesquisa jurídica de alto impacto coordenados por doutores, com bolsas de estágio pós-doutoral e auxílio financeiro, visando apoiar estudos estratégicos para o Conselho Nacional de Justiça. O apoio visa fortalecer a produção científica aplicada às necessidades do Poder Judiciário e promover integração entre academia e sistema de justiça.",
-      "publico_alvo": "pesquisadores doutores que atuam como coordenadores principais de projetos de pós-graduação",
-      "resumo": "O edital CAPES/CNJ financia pesquisas jurídicas de alto impacto coordenadas por doutores, com bolsas e auxílio financeiro, visando apoiar estudos estratégicos para o Conselho Nacional de Justiça. O público-alvo são pesquisadores doutores vinculados a programas de pós-graduação. As inscrições iniciam em 31 de agosto de 2026, mas o prazo final não está informado. O valor total do edital é de R$ 412.000,00, com apoio de até R$ 82.400,00 por projeto.",
-      "principais_requisitos": [
-        "Ser docente vinculado a Pós-Graduação stricto sensu recomendado pela CAPES",
-        "Possuir título de doutor há pelo menos 5 anos",
-        "Ter currículo Lattes atualizado há no máximo seis meses da submissão"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:24:57",
-      "data_analise": "2026-11-25T12:43:52"
-    },
-    {
-      "id": 38,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Plano Nacional de Formação de Professores da Educação Básica (Parfor)",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
-      "prazo_inscricao": "até 17h do dia 17/11/2026 (Horário Oficial de Brasília)",
-      "valor": "não informado",
-      "objeto": "Fomentar a oferta de cursos de licenciatura para formação inicial de professores em serviço na rede pública de educação básica, incluindo primeira licenciatura, segunda licenciatura e formação pedagógica.",
-      "publico_alvo": "Instituições de Ensino Superior (IES) e professores da rede pública de educação básica em exercício.",
-      "resumo": "O Parfor é um programa da CAPES que oferece cursos de licenciatura para professores da rede pública de educação básica. As Instituições de Ensino Superior (IES) devem enviar propostas pelo SiCapes. Os professores precisam ter currículo na Plataforma Freire e atuar na rede pública. O prazo para envio de propostas pelas IES terminou em 17/11/2026. Não há valor total do edital informado.",
-      "principais_requisitos": [
-        "Enviar proposta no SiCapes até 17/11/2026 (para IES)",
-        "Ter currículo cadastrado na Plataforma Freire (para professores)",
-        "Manifestar interesse em curso de licenciatura na Plataforma Freire",
-        "Ter participação deferida pela secretaria de educação",
-        "Comprovar exercício da docência na rede pública de educação básica",
-        "Atuar na área do curso solicitado"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:24:47",
-      "data_analise": "2026-11-25T12:43:14"
-    },
-    {
-      "id": 37,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa OBEDUC-EI - Observatório da Educação Especial Inclusiva",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/observatorio-da-educacao-especial-inclusiva-obeduc-ei",
-      "prazo_inscricao": "13/10/2026",
-      "valor": "não informado",
-      "objeto": "Financia a criação e operação de uma rede nacional de instituições públicas de educação superior dedicada à pesquisa, monitoramento e apoio à Política Nacional de Educação Especial Inclusiva. O apoio inclui bolsas, produção de indicadores, materiais e capacitação para profissionais da educação.",
-      "publico_alvo": "Pesquisadores, docentes, estudantes e profissionais da educação vinculados a instituições públicas de ensino superior",
-      "resumo": "O edital financia a rede Observatório da Educação Especial Inclusiva, apoiando pesquisa, indicadores e capacitação de profissionais da educação pública. As propostas devem ser enviadas via SiCapes, com inscrições abertas até 13/10/2026. Bolsas variam de R$ 700,00 a R$ 5.300,00. O foco é a PNEEI em âmbito nacional.",
-      "principais_requisitos": [
-        "Submissão via SiCapes",
-        "Recurso via SiCapes",
-        "Observância dos prazos",
-        "Vinculação a instituições públicas"
-      ],
-      "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-11-25T14:24:36",
-      "data_analise": "2026-11-25T12:41:52"
-    },
-    {
-      "id": 36,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa de Desenvolvimento Acadêmico Indígena (PDAI)",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/programa-de-desenvolvimento-academico-indigena-pdai",
-      "prazo_inscricao": "05/11/2026 a 11/11/2026",
-      "valor": "R$ 2.100,00 e R$ 3.100,00",
-      "objeto": "O programa visa ampliar o acesso, a permanência e a formação de estudantes indígenas na pós-graduação stricto sensu, reduzindo desigualdades e fortalecendo a produção científica indígena. O edital regulamenta a seleção de programas participantes e a concessão de bolsas de mestrado e doutorado.",
-      "publico_alvo": "estudantes indígenas matriculados ou interessados em mestrado e doutorado",
-      "resumo": "O edital CAPES nº 23/2026 destina-se a apoiar estudantes indígenas em mestrado e doutorado, oferecendo bolsas mensais de R$ 2.100,00 a R$ 3.100,00. As inscrições vão de 05 a 11 de novembro de 2026, com etapas de análise, recursos e homologação até março de 2027.",
-      "principais_requisitos": [
-        "Ser estudante indígena",
-        "Estar matriculado em programa de pós‑graduação (PPG)",
-        "Apresentar documentação exigida (Termo de Adesão, Declaração de Pertencimento Étnico)",
-        "Inscrição entre 05 e 11 de novembro de 2026",
-        "Possuir bolsa CAPES de mestrado ou doutorado",
-        "Passar por análise documental e seleção pelos PPGs"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:24:26",
-      "data_analise": "2026-11-25T12:41:06"
-    },
-    {
-      "id": 35,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa de Doutorado-sanduíche no Exterior (PDSE)",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse",
-      "prazo_inscricao": "De 20 de outubro a 18 de novembro de 2026 até às 17h (horário de Brasília)",
-      "valor": "não informado",
-      "objeto": "Conceder bolsas de doutorado sanduíche no exterior para cursos de Doutorado reconhecidos pela CAPES, priorizando pesquisas em áreas menos consolidadas no Brasil.",
-      "publico_alvo": "Estudantes de cursos de Doutorado reconhecidos pela CAPES, selecionados por suas Instituições de Ensino Superior (IES).",
-      "resumo": "O edital PDSE da CAPES oferece bolsas de doutorado sanduíche no exterior para estudantes de cursos reconhecidos pela CAPES. As inscrições ocorrem de 20 de outubro a 18 de novembro de 2026. Os benefícios incluem mensalidade, auxílio deslocamento, instalação e seguro-saúde. O estágio dura de 4 a 9 meses. Não há valor específico informado no texto.",
-      "principais_requisitos": [
-        "Estar matriculado em curso de Doutorado reconhecido pela CAPES",
-        "Apresentar Proposta de Pesquisa",
-        "Passar por seleção interna na Instituição de Ensino Superior",
-        "Não acumular bolsa de mesma finalidade de agência de fomento brasileira",
-        "Não ter recebido bolsa no exterior na mesma modalidade anteriormente",
-        "Comprovar proficiência em língua estrangeira"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:24:14",
-      "data_analise": "2026-11-25T12:40:14"
-    },
-    {
-      "id": 34,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa Rede de Pesquisa e Desenvolvimento da Região Nordeste",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-regiao-nordeste",
-      "prazo_inscricao": "não informado",
-      "valor": "R$ 114.861.794,40",
-      "objeto": "Financia projetos de formação de recursos humanos de alto nível para consolidar programas de pós-graduação, criar novas áreas estratégicas e interiorizar a pós-graduação na região Nordeste. O apoio visa também fortalecer a produção científica, o desenvolvimento socioeconômico e a integração entre setores acadêmico e não acadêmico.",
-      "publico_alvo": "Dirigentes máximos de Fundações Estaduais de Amparo à Pesquisa (FAP) vinculadas ao CONFAP",
-      "resumo": "O edital destina recursos da CAPES para apoiar projetos de formação de recursos humanos de alto nível na região Nordeste. Financia até 36 projetos, com investimento máximo de R$ 3.190.605,40 cada. A FAP proponente deve ser dirigente de uma Fundação Estadual de Amparo à Pesquisa vinculada ao CONFAP. A contrapartida da FAP deve ser de, no mínimo, 30% do valor total do projeto. As inscrições iniciam em 03/08/2026, mas o prazo final não está especificado.",
-      "principais_requisitos": [
-        "Dirigente máximo de FAP vinculada ao CONFAP",
-        "Proposta submetida a um dos eixos estratégicos",
-        "Contrapartida mínima de 30% do valor da CAPES",
-        "Inscrições apenas via plataforma SICAPES",
-        "Documentação exigida pelo item 7 do edital",
-        "Propostas fora do prazo ou por meio não aceitas"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:24:00",
-      "data_analise": "2026-11-25T12:38:53"
-    },
-    {
-      "id": 33,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026",
-      "link": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
-      "prazo_inscricao": "não informado",
-      "valor": "não informado",
-      "objeto": "Avaliar propostas de curso novo em nível de mestrado e/ou doutorado para autorizar a oferta de programas de pós-graduação stricto sensu em todo o país. O edital destina-se a receber e analisar propostas de novos cursos, considerando modalidades acadêmicas ou profissionais, presenciais ou a distância.",
-      "publico_alvo": "Docentes ou pesquisadores vinculados a instituições de ensino superior cadastradas na CAPES",
-      "resumo": "Edital CAPES nº 20/2026 abre inscrições para propostas de curso novo em nível de mestrado ou doutorado. Podem submeter IES cadastradas ou atualizadas na Plataforma Sucupira, com requisitos de infraestrutura e docentes. O prazo final de envio da proposta não está especificado no trecho. A participação de ONGs não é prevista.",
-      "principais_requisitos": [
-        "Grupo de docentes/pesquisadores com liderança",
-        "Instalações físicas, laboratórios, biblioteca e recursos de informática",
-        "Instituição cadastrada/atualizada na Plataforma Sucupira",
-        "Proposta vinculada à mesma modalidade de programa preexistente",
-        "Cadastro/atualização até 18h 19/11/2026",
-        "Respeitar prazo final de envio da proposta"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:23:45",
-      "data_analise": "2026-11-25T12:38:14"
-    },
-    {
-      "id": 32,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa CAPES/Universidade em Buffalo (CAPES/UB) - Professor Visitante",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-universidade-em-buffalo-capes-ub-professor-visitante",
-      "prazo_inscricao": "Até às 17h do dia 31 de agosto de 2026 (horário oficial de Brasília)",
-      "valor": "até R$ 3.262.700,00",
-      "objeto": "Seleção de bolsistas nas modalidades Professor Visitante Sênior e Júnior no Exterior para atividades de pesquisa, orientações, docência e visitas técnicas na Universidade em Buffalo, nos EUA.",
-      "publico_alvo": "Professores ou pesquisadores com vínculo empregatício com Instituições de Ensino Superior, institutos e centros de pesquisa do Brasil",
-      "resumo": "O edital seleciona professores e pesquisadores vinculados a instituições de ensino superior brasileiras para bolsas de visitante sênior ou júnior na Universidade em Buffalo, nos EUA. As atividades incluem pesquisa, orientação, docência e visitas técnicas. As inscrições são gratuitas e online, com prazo até 31 de agosto de 2026. O valor total é de até R$ 3.262.700,00 para 20 bolsistas.",
-      "principais_requisitos": [
-        "Vínculo empregatício com Instituições de Ensino Superior, institutos e centros de pesquisa do Brasil",
-        "Formação e experiência profissional com contribuição inovadora",
-        "Inscrição gratuita e exclusivamente pela internet",
-        "Envio da documentação obrigatória até o prazo final",
-        "Relevância para o desenvolvimento científico e tecnológico da área no Brasil"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:23:40",
-      "data_analise": "2026-11-25T12:37:31"
-    },
-    {
-      "id": 31,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa Caminhos Amefricanos",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
-      "prazo_inscricao": "22 de maio de 2026",
-      "valor": "não informado",
-      "objeto": "Financia intercâmbios de curta duração no exterior para docentes e discentes pretas, pardas ou quilombolas. O objetivo é combater o racismo e promover a História e Cultura Africana e a Educação de Relações Étnico‑Raciais.",
-      "publico_alvo": "Docentes da educação básica pública pretas, pardas ou quilombolas; e discentes pretas, pardas ou quilombolas matriculados a partir do 5º semestre de licenciaturas em instituições de ensino superior públicas.",
-      "resumo": "Edital CAPES financia intercâmbios curtos no exterior para docentes e discentes pretas, pardas ou quilombolas. São oferecidas 50 vagas em cada uma das edições Panamá, Angola e México. Requisitos: docentes da educação básica pública ou discentes de licenciaturas públicas a partir do 5º semestre. Atividades incluem estudo, eventos científicos e visitas a escolas, locais históricos e museus. Inscrições encerradas em 22 de maio de 2026.",
-      "principais_requisitos": [
-        "Docentes da educação básica pública pretas, pardas ou quilombolas",
-        "Discentes pretas, pardas ou quilombolas matriculados a partir do 5º semestre de licenciaturas em IES públicas",
-        "Estudo de curta duração no exterior (Panamá, Angola ou México)",
-        "Desenvolvimento de ações como eventos científicos e visitas guiadas",
-        "Respeito ao cronograma de inscrições e prazos"
-      ],
-      "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-11-25T14:23:27",
-      "data_analise": "2026-11-25T12:36:04"
-    },
-    {
-      "id": 30,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa de Desenvolvimento da Pós-Graduação (PDPG) – Formação Profissional de Nutricionistas",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/programa-de-desenvolvimento-da-pos-graduacao-pdpg-formacao-profissional-de-nutricionistas",
-      "prazo_inscricao": "18 de setembro de 2026",
-      "valor": "não informado",
-      "objeto": "O edital financia a oferta de turmas de mestrado profissional em pós-graduação stricto sensu para qualificar nutricionistas e apoiar o desenvolvimento de soluções técnico-científicas, inovação e políticas públicas em saúde, alimentação e nutrição. Destina recursos para projetos acadêmico-profissionais, pesquisa aplicada e inovação.",
-      "publico_alvo": "coordenadores, docentes ou colaboradores de programas de pós-graduação stricto sensu (mestrado profissional) recomendados pela CAPES, com vínculo formal à instituição de ensino, título de doutor e que desenvolvam projetos voltados à formação de nutricionistas",
-      "resumo": "O edital destina recursos para a formação de nutricionistas por meio de turmas de mestrado profissional em pós-graduação stricto sensu. Só podem participar coordenadores, docentes ou colaboradores de PPGs recomendados pela CAPES, com vínculo institucional e título de doutor. As propostas devem ser submetidas até 18 de setembro de 2026. O programa visa reduzir desigualdades regionais e fortalecer políticas públicas em saúde e alimentação.",
-      "principais_requisitos": [
-        "ser coordenador, docente ou colaborador de PPG stricto sensu recomendado pela CAPES",
-        "ter currículo Lattes atualizado (máx. 6 meses)",
-        "possuir vínculo formal com a instituição de ensino",
-        "possuir título de doutor(a)",
-        "estar vinculado a PPG com infraestrutura adequada",
-        "destinar vagas exclusivamente a nutricionistas inscritos nos CRNs"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:23:17",
-      "data_analise": "2026-11-25T12:35:29"
-    },
-    {
-      "id": 29,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa CAPES/CLIMAT-AMSUD",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-climat-amsud",
-      "prazo_inscricao": "29/10/2026 17h",
-      "valor": "não informado",
-      "objeto": "Seleção de até 15 projetos conjuntos de pesquisa para cooperação acadêmica entre instituições brasileiras, francesas e da América do Sul. O programa visa aprofundar a cooperação e a mobilidade de professores, pesquisadores e estudantes.",
-      "publico_alvo": "Pesquisadores e educadores de instituições de ensino superior brasileiras, francesas e dos países da América do Sul, incluindo jovens pesquisadores e docentes com doutorado.",
-      "resumo": "O edital CAPES/CLIMAT-AMSUD financia até 15 projetos conjuntos de pesquisa entre instituições brasileiras, francesas e da América do Sul. Oferece bolsas de estudo, auxílios e missões de trabalho para professores, pesquisadores e estudantes de pós‑graduação. As inscrições devem ser feitas até 29 de outubro de 2026 e são restritas a pesquisadores com doutorado.",
-      "principais_requisitos": [
-        "Doutor com título há ≥5 anos",
-        "Proposta com plano de ações conjuntas",
-        "Inscrição via CAPES (Brasil) e via proponente no exterior",
-        "Proficiência linguística C1/DALF ou B2/DELF",
-        "Limite de 1 missão de trabalho por ano (exceção ao coordenador)"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:22:56",
-      "data_analise": "2026-11-25T12:34:41"
-    },
-    {
-      "id": 28,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa CAPES/STIC-AMSUD",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-stic-amsud-capes",
-      "prazo_inscricao": "não informado",
-      "valor": "não informado",
-      "objeto": "Financia projetos conjuntos de pesquisa em ciência e tecnologia, com foco em cooperação regional entre instituições brasileiras, francesas e dos países da América do Sul, especialmente nas tecnologias de informação e comunicação. Os projetos têm duração de dois anos e envolvem pelo menos dois países da região sul-americana e uma equipe de cientistas franceses.",
-      "publico_alvo": "Coordenadores brasileiros e internacionais de instituições de ensino superior ou pesquisa, e equipes de cientistas (professores, pesquisadores e estudantes de pós-graduação) vinculadas a tais instituições, com participação de pelo menos dois países da América do Sul e ao menos uma equipe francesa.",
-      "resumo": "O edital destina recursos a projetos conjuntos de pesquisa em TIC entre instituições brasileiras, francesas e dos países da América do Sul. Os projetos duram 2 anos, envolvem pelo menos dois países sul‑americanos e uma equipe francesa, e incluem missões de trabalho e bolsas de estudo. As inscrições são gratuitas e feitas exclusivamente pela internet, com prazo ainda não especificado.",
-      "principais_requisitos": [
-        "Projeto com duração de 2 anos, improrrogáveis",
-        "Participação de pelo menos dois países da América do Sul e uma equipe francesa",
-        "Proposta apresentada pelos coordenadores brasileiro e internacional",
-        "De 2 a 4 missões de trabalho (7‑10 dias), sendo 1 obrigatória do coordenador e 1 da pesquisadora",
-        "Máximo de uma missão por ano por membro, sem missões consecutivas (exceção ao coordenador)",
-        "Inclusão de atividades de pesquisa, mobilidade e equilíbrio de gênero"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:22:40",
-      "data_analise": "2026-11-25T12:34:00"
-    },
-    {
-      "id": 27,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa CAPES/MATH-AMSUD",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-math-amsud",
-      "prazo_inscricao": "não informado",
-      "valor": "não informado",
-      "objeto": "Financia projetos conjuntos de pesquisa em matemática entre a França e pelo menos dois países sul‑americanos. Os projetos têm duração de dois anos e visam fortalecer redes de investigação e cooperação regional.",
-      "publico_alvo": "Coordenadores de projetos de pesquisa em matemática, incluindo instituições e pesquisadores brasileiros e estrangeiros.",
-      "resumo": "O edital destina‑se a financiar projetos conjuntos de pesquisa em matemática entre a França e pelo menos dois países sul‑americanos. Os projetos duram 2 anos, envolvem equipes brasileiras e estrangeiras, e recebem até 5 propostas. As inscrições são gratuitas e feitas pela internet, com prazo ainda não informado. Bolsas e auxílios cobrem deslocamento, saúde e diárias para pesquisadores.",
-      "principais_requisitos": [
-        "Projeto com duração de 2 anos improrrogável",
-        "Participação de pelo menos dois países sul‑americanos e equipe francesa",
-        "Coordenador brasileiro com vínculo permanente ativo",
-        "Missões de 7 a 10 dias, 2 a 4 no total, 1 obrigatória pelo coordenador",
-        "Apresentação da proposta exclusivamente pela internet",
-        "Inscrições gratuitas via formulário CAPES"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:22:30",
-      "data_analise": "2026-11-25T12:33:21"
-    },
-    {
-      "id": 26,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa CAPES/AUGM",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-capes-augm",
-      "prazo_inscricao": "02/07/2026",
-      "valor": "não informado",
-      "objeto": "Seleção de projetos conjuntos de pesquisa para fomentar a pesquisa e a formação de recursos humanos de alto nível mediante intercâmbio científico e mobilidade acadêmica entre IES brasileiras e universidades da AUGM.",
-      "publico_alvo": "Proponentes que sejam IES brasileiras ou universidades membros da AUGM",
-      "resumo": "O edital CAPES/AUGM seleciona projetos conjuntos de pesquisa entre IES brasileiras e universidades da AUGM, oferecendo bolsas e benefícios para mobilidade e intercâmbio científico. As inscrições devem ser feitas online até 02/07/2026, obedecendo normas e documentos exigidos. O financiamento máximo dura até 4 anos.",
-      "principais_requisitos": [
-        "Respeitar o Regulamento Geral para Projetos Internacionais e o Regulamento para Bolsas no Exterior",
-        "Apresentar a proposta pelo formulário online https://inscricao.capes.gov.br",
-        "Redigir a proposta em português (pt-BR) ou espanhol",
-        "Incluir a documentação discriminada no edital",
-        "Cumprir todas as condições de participação estipuladas no edital",
-        "Enviar a proposta dentro dos prazos estabelecidos no cronograma"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:22:21",
-      "data_analise": "2026-11-25T12:32:44"
-    },
-    {
-      "id": 25,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa CAPES/Brafitec",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-capes-brafitec",
-      "prazo_inscricao": "08/07/2026 17h",
-      "valor": "não informado",
-      "objeto": "Seleciona até 25 projetos de parceria para formação de recursos humanos de alto nível por meio de intercâmbio científico e acadêmico entre instituições brasileiras e estrangeiras, focando em pesquisa de engenharia de graduação. Financia projetos de 2 anos, prorrogáveis por 2 anos, com bolsas, deslocamento, diárias e material de consumo.",
-      "publico_alvo": "Docentes, pesquisadores ou discentes que sejam doutores há ao menos 5 anos e proponentes de projetos nas instituições brasileiras e no exterior.",
-      "resumo": "O edital CAPES/Brafitec seleciona até 25 projetos de parceria entre instituições brasileiras e estrangeiras para formação de recursos humanos de alto nível em engenharia de graduação, com duração de 2 anos (prorrogáveis 2). Financia bolsas, deslocamento, diárias e material de consumo, com requisitos de doutorado e submissão de proposta até 08/07/2026.",
-      "principais_requisitos": [
-        "Doutor há ao menos 5 anos na data do encerramento das inscrições",
-        "Proposta com plano de ações conjuntas e programação de formação de recursos",
-        "Inscrição eletrônica via plataforma e envio de documentos PDF ≤5 MB",
-        "Não acumular bolsa da mesma finalidade concedida por agências nacionais ou internacionais",
-        "Estudantes/pesquisadores que já usufruíram da bolsa no exterior não poderão ser contemplados novamente",
-        "Proponente no Brasil e no exterior devem seguir prazos e formas estabelecidos no edital"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:22:11",
-      "data_analise": "2026-11-25T12:31:54"
-    },
-    {
-      "id": 24,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa Cátedra Maison du Brésil",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-catedra-maison-du-bresil",
-      "prazo_inscricao": "03 de julho de 2026",
-      "valor": "não informado",
-      "objeto": "O programa financia bolsistas da Cátedra para fortalecer cooperações científicas Brasil‑França. Também promove a formação doutoral e projetos de pesquisa conjuntos.",
-      "publico_alvo": "bolsistas da modalidade Cátedra",
-      "resumo": "Edital CAPES 18/2026 seleciona bolsistas da Cátedra Maison du Brésil para cooperação Brasil‑França. Dura 2 anos, com possibilidade de recondução. Benefícios incluem mensalidade, deslocamento, instalação, saúde e adicional. Inscrições até 03 de julho de 2026. Resultado final divulgado em outubro de 2026.",
-      "principais_requisitos": [
-        "Análise de Currículo, Declaração de Interesse e Plano de Trabalho",
-        "Duração de 2 anos com recondução única",
-        "Ser bolsista da modalidade Cátedra",
-        "Instituição brasileira ou estrangeira cadastrada no sistema CAPES",
-        "Inscrição até 03 de julho de 2026"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:21:56",
-      "data_analise": "2026-11-25T12:30:38"
-    },
-    {
-      "id": 23,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa AURORA - Continuidade da Trajetória de Mães Cientistas",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/programa-aurora",
-      "prazo_inscricao": "não informado",
-      "valor": "não informado",
-      "objeto": "Financia apoio acadêmico-científico a professoras gestantes ou mães de crianças de até dois anos, vinculadas a programas de pós-graduação stricto sensu recomendados pela CAPES, para garantir a continuidade de suas atividades de pesquisa e ensino. O programa ainda promove a equidade de gênero e a permanência das mulheres na ciência.",
-      "publico_alvo": "Professoras gestantes ou mães de crianças de até dois anos, vinculadas a programas de pós-graduação stricto sensu recomendados pela CAPES",
-      "resumo": "O edital destina apoio a professoras gestantes ou mães de crianças de até 2 anos vinculadas a pós-graduação recomendada pela CAPES. O programa financia a continuidade da pesquisa e ensino durante a gestação e pós-licença. As inscrições foram encerradas por falta de recursos orçamentários. O resultado final do 1º ciclo indica 201 propostas aprovadas.",
-      "principais_requisitos": [
-        "Ser professora gestante ou mãe de criança de até 2 anos",
-        "Vincular-se a programa de pós-graduação stricto sensu recomendado pela CAPES",
-        "Estar em fase de gestação ou pós-licença-maternidade",
-        "Participar da chamada pública com critérios definidos",
-        "Apresentar recurso dentro de 3 dias úteis caso seja não recomendada"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:21:48",
-      "data_analise": "2026-11-25T12:29:51"
-    },
-    {
-      "id": 21,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Política de Novação para Bolsistas e Ex-bolsistas no Exterior",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
-      "prazo_inscricao": "15/07/2026",
-      "valor": "não informado",
-      "objeto": "Financia a novação da obrigação de retorno e permanência no Brasil de bolsistas e ex-bolsistas no exterior. O objetivo é garantir sua continuidade na educação, pesquisa e inovação.",
-      "publico_alvo": "bolsistas e ex-bolsistas, incluindo os residentes no exterior",
-      "resumo": "O edital CAPES financia a novação da obrigação de retorno e permanência no Brasil de bolsistas e ex-bolsistas. As inscrições são feitas exclusivamente online, com formulário e documentos PDF até 15/07/2026. O público-alvo são bolsistas e ex-bolsistas, sem previsão de participação de ONGs.",
-      "principais_requisitos": [
-        "Formulário on-line em português",
-        "Documentos PDF ≤5 MB",
-        "Anexar documentos obrigatórios",
-        "Preencher modelo atualizado na CAPES",
-        "Envio exclusivo pela internet"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:21:21",
-      "data_analise": "2026-11-25T12:28:28"
-    },
-    {
-      "id": 20,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Pé-de-meia Licenciaturas",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
-      "prazo_inscricao": "20/02/2026 a 19/12/2026",
-      "valor": "R$ 700,00; R$ 350,00",
-      "objeto": "Financia bolsas mensais e incentivo à docência para estudantes de licenciatura que se dedicam integralmente ao curso e à docência. O objetivo é reduzir a evasão e melhorar a educação básica.",
-      "publico_alvo": "Estudantes que obtiveram alto desempenho no Exame Nacional do Ensino Médio (Enem) e que ingressaram em cursos de licenciatura presenciais por meio do SiSU, Prouni ou Fies.",
-      "resumo": "O edital financia bolsas mensais de R$ 700,00 e incentivo de R$ 350,00 para estudantes de licenciatura que se destacam no Enem e ingressam por SiSU, Prouni ou Fies. As inscrições ficam abertas de 20/02/2026 a 19/12/2026. O programa visa reduzir evasão e incentivar a docência na educação básica.",
-      "principais_requisitos": [
-        "Alto desempenho no Enem",
-        "Ingresso em curso de licenciatura presencial via SiSU, Prouni ou Fies",
-        "Cadastro de currículo e pré-inscrição na Plataforma Freire",
-        "Ativar conta poupança social no Banco do Brasil",
-        "Completar curso e exercer docência na rede pública básica"
-      ],
-      "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-11-25T14:21:11",
-      "data_analise": "2026-11-25T12:27:52"
-    },
-    {
-      "id": 17,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa CAPES/Cofecub",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/cofecub",
-      "prazo_inscricao": "29 de maio de 2026",
-      "valor": "não informado",
-      "objeto": "Seleciona projetos conjuntos de pesquisa Brasil‑França para fomentar a pesquisa e a formação de recursos humanos de alto nível por meio de intercâmbio científico e mobilidade acadêmica entre instituições brasileiras e instituições francesas. O apoio será concedido por meio de bolsas e benefícios para doutorado sanduíche, pós‑doutorado, professor visitante júnior e sênior.",
-      "publico_alvo": "candidatos e beneficiários de projetos de pesquisa Brasil‑França vinculados a instituições de ensino superior ou de pesquisa brasileiras e instituições similares na França",
-      "resumo": "Edital CAPES/Cofecub seleciona projetos conjuntos Brasil‑França para apoiar pesquisa e formação de recursos humanos de alto nível. Oferece bolsas e benefícios como auxílio deslocamento, seguro saúde, diárias e mensalidade. Requer registro no ORCID e inscrição via internet até 29/05/2026. Destina‑se a instituições de ensino superior e pesquisa.",
-      "principais_requisitos": [
-        "Registro obrigatório no ORCID",
-        "Projeto conjunto Brasil‑França",
-        "Duração máxima de financiamento: 4 anos",
-        "Inscrição exclusivamente pela internet",
-        "Formulário online e documentos obrigatórios",
-        "Inscrição gratuita"
-      ],
-      "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-11-25T14:20:43",
-      "data_analise": "2026-11-25T12:26:11"
-    },
-    {
-      "id": 16,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Probral",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/probral",
-      "prazo_inscricao": "28 de maio de 2026",
-      "valor": "não informado",
-      "objeto": "Financia projetos conjuntos de pesquisa que fomentam o intercâmbio científico entre grupos de pesquisa brasileiros e alemães. O objetivo é o desenvolvimento e a publicação de pesquisas de maior impacto acadêmico.",
-      "publico_alvo": "Docentes, pesquisadores e discentes de pós‑graduação (pós‑doutorado e doutorado) vinculados a instituições de ensino superior brasileiras e alemãs.",
-      "resumo": "Edital CAPES/DAAD Probral financia projetos conjuntos de pesquisa entre instituições brasileiras e alemãs. Destina bolsas de doutorado‑sanduíche (6‑10 meses) e pós‑doutorado (3‑10 meses). Inscrições abertas até 28 de maio de 2026, com prazo de 90 dias para cadastro das missões. Resultados divulgados até 31 de dezembro de 2026 e início das atividades em janeiro de 2027.",
-      "principais_requisitos": [
-        "Projeto conjunto Brasil‑Alemanha",
-        "Inscrição exclusivamente online via formulário CAPES",
-        "Envio simultâneo ao Brasil (CAPES) e à Alemanha (DAAD)",
-        "Prazo mínimo de 90 dias para cadastro após a Missão de Estudos",
-        "Duração do projeto: 2 anos, renovável por até 2 anos",
-        "Documentação obrigatória e aceitação das normas do edital"
-      ],
-      "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-11-25T14:20:27",
-      "data_analise": "2026-11-25T12:25:24"
-    },
-    {
-      "id": 15,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Prêmio CAPES de Tese",
-      "link": "https://www.gov.br/capes/pt-br/assuntos/premios/premio-capes-de-tese",
-      "prazo_inscricao": "não informado",
-      "valor": "não informado",
-      "objeto": "Premiar as melhores teses de conclusão de doutorado defendidas em programas de pós-graduação brasileiros.",
-      "publico_alvo": "candidatos que defendam teses de doutorado em programas de pós-graduação brasileiros",
-      "resumo": "O edital premia as melhores teses de doutorado defendidas em programas de pós-graduação brasileiros, reconhecendo originalidade, relevância e valor educacional. A data de publicação é 10/03/2021, com última atualização em 23/11/2026. Não há prazo de inscrição informado. A participação é restrita a indivíduos, não a ONGs.",
-      "principais_requisitos": [
-        "Tese de conclusão de doutorado",
-        "Defesa em programa de pós-graduação stricto sensu no Brasil",
-        "Originalidade do trabalho",
-        "Relevância para desenvolvimento científico, tecnológico, cultural, social e de inovação",
-        "Valor agregado ao sistema educacional"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:20:16",
-      "data_analise": "2026-11-25T12:24:48"
-    },
-    {
-      "id": 14,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa CAPES/MES-CUBA - Docentes",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-docentes",
-      "prazo_inscricao": "Até às 17h do dia 03 de julho de 2026",
-      "valor": "não informado",
-      "objeto": "Financia bolsas de estudo para o intercâmbio de professores cubanos no Brasil, nas modalidades doutorado-sanduíche ou pós-doutorado. O objetivo é qualificar professores e pesquisadores cubanos em programas de pós-graduação reconhecidos pela Capes.",
-      "publico_alvo": "candidatos e beneficiários dos programas de fomento da Diretoria de Relações Internacionais",
-      "resumo": "O edital destina bolsas de estudo para professores cubanos, nas modalidades doutorado-sanduíche ou pós-doutorado, com o objetivo de qualificar recursos humanos de alto nível. As inscrições são gratuitas e devem ser feitas até 3 de julho de 2026, mediante formulário online e envio de documentos. A CAPES exige registro no ORCID para todos os candidatos e beneficiários.",
-      "principais_requisitos": [
-        "registro no ORCID",
-        "preenchimento do formulário de inscrição online",
-        "envio da documentação obrigatória"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:20:14",
-      "data_analise": "2026-11-25T12:24:08"
-    },
-    {
-      "id": 13,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa Capes/MES-Cuba - Projetos",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
-      "prazo_inscricao": "12 de junho de 2026",
-      "valor": "não informado",
-      "objeto": "Financia projetos conjuntos de pesquisa entre grupos brasileiros e cubanos, visando o intercâmbio científico e o desenvolvimento entre os países. O apoio cobre deslocamento, diárias, bolsas e demais benefícios para pesquisadores e discentes.",
-      "publico_alvo": "coordenadores de projetos, pesquisadores e beneficiários ativos vinculados a instituições de ensino superior ou de pesquisa, brasileiros ou cubanos",
-      "resumo": "O edital destina recursos para projetos conjuntos de pesquisa entre Brasil e Cuba, com duração de 2 anos. Financia viagens, diárias, bolsas e demais benefícios para pesquisadores e discentes. Inscrições são gratuitas, feitas online até 12 de junho de 2026. É necessário registrar todos os participantes no ORCID. O programa visa promover o intercâmbio científico entre os dois países.",
-      "principais_requisitos": [
-        "registro no ORCID para candidatos e beneficiários",
-        "grupos de pesquisa brasileiros e cubanos vinculados a IES ou de pesquisa",
-        "duração do projeto de 2 anos, prorrogável por igual período",
-        "missão de 7 a 10 dias",
-        "bolsa para deslocamento de discentes",
-        "inscrição via formulário online e envio de documentos conforme edital"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:20:04",
-      "data_analise": "2026-11-25T12:23:29"
-    },
-    {
-      "id": 12,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa Cátedra Jorge Amado",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
-      "prazo_inscricao": "30 de dezembro de 2026",
-      "valor": "até R$ 959.131,11",
-      "objeto": "Financia bolsistas nas modalidades Cátedra e Professor Visitante no Brasil para promover cooperação acadêmica entre Cuba e Brasil e aprofundar conhecimento sobre o Brasil em Cuba.",
-      "publico_alvo": "bolsistas e docentes/pesquisadores brasileiros de alto nível vinculados a instituições de ensino superior ou centros de pesquisa",
-      "resumo": "O edital financia bolsas de pesquisa e docência para colaborar entre Cuba e Brasil, com duração de 6 a 12 meses. O prazo para inscrição vai até 30 de dezembro de 2026. Bolsistas recebem mensalidade, deslocamento, instalação, saúde e demais benefícios. É necessário enviar proposta finalizada e relatório final em 60 dias. A participação de ONGs não é prevista.",
-      "principais_requisitos": [
-        "Propostas devem estar finalizadas até 30 de dezembro de 2026",
-        "Relatório final a ser enviado em até 60 dias",
-        "Início das atividades dentro de até 60 dias após a bolsa",
-        "Chegada ao Brasil com recursos próprios para garantir acesso aos recursos",
-        "Cumprimento dos prazos de envio de documentos, sob risco de suspensão",
-        "Implementação da bolsa dentro dos prazos e critérios do edital"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:19:54",
-      "data_analise": "2026-11-25T12:22:41"
-    },
-    {
-      "id": 8,
-      "orgao": "CNPq",
-      "titulo": "Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
-      "prazo_inscricao": "07/01/2027",
-      "valor": "R$425.438.160,00",
-      "objeto": "Conceder bolsas nas modalidades Produtividade em Desenvolvimento Tecnológico e Extensão Inovadora (DT), Produtividade em Pesquisa (PQ) e Produtividade em Pesquisa Sênior (PQ-Sr).",
-      "publico_alvo": "Pesquisadores que se destaquem entre seus pares, com produção científica, tecnológica e de inovação de destaque.",
-      "resumo": "A Chamada CNPq nº 33/2026 concede bolsas de produtividade nas modalidades DT, PQ e PQ-Sr. Podem participar pesquisadores com produção destacada em ciência, tecnologia e inovação. As inscrições vão de 07/10/2026 a 07/01/2027. O valor global estimado é de R$425.438.160,00 para a Linha 1.",
-      "principais_requisitos": [
-        "Pesquisador com destaque na área de atuação",
-        "Produção científica, tecnológica e de inovação de destaque",
-        "Enquadramento nas linhas DT, PQ ou PQ-Sr",
-        "Submissão na Plataforma Integrada Carlos Chagas",
-        "Atender aos requisitos mínimos de elegibilidade do Anexo I"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:19:08",
-      "data_analise": "2026-11-25T12:18:10"
-    },
-    {
-      "id": 7,
-      "orgao": "CNPq",
-      "titulo": "Chamada Pública MCTI/CNPq/ANR N° 32/2026",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
-      "prazo_inscricao": "31/03/2027",
-      "valor": "até R$ 6.000.000,00",
-      "objeto": "Selecionar até 4 projetos de pesquisa conjuntos Brasil‑França que contribuam para o desenvolvimento científico, tecnológico e de inovação do país. Financiamento de recursos para as equipes brasileiras e francesas.",
-      "publico_alvo": "pessoas interessadas, especialmente grupos de pesquisa brasileiros e franceses",
-      "resumo": "A chamada CNPq/ANR 32/2026 seleciona até 4 projetos conjuntos Brasil‑França para pesquisa que avance ciência, tecnologia e inovação. O financiamento vai até R$ 6 milhões, sendo repartido entre as equipes dos dois países. Inscrições vão de 03/09/2026 a 31/03/2027. O prazo para envio das propostas é 31/03/2027. A avaliação ocorre de abril a setembro de 2027.",
-      "principais_requisitos": [
-        "Cumprir termos e condições da chamada e requisitos da ANR",
-        "Proposta dentro do prazo de submissão (03/09/2026 a 31/03/2027)",
-        "Adequação das áreas da proposta às áreas estratégicas da chamada",
-        "Elegibilidade do proponente, da equipe e da instituição de execução",
-        "Conformidade com requisitos específicos da ANR"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:18:42",
-      "data_analise": "2026-11-25T12:16:26"
-    },
-    {
-      "id": 6,
-      "orgao": "CNPq",
-      "titulo": "Chamada CNPq Nº 34/2026 - Auxílio à Promoção de Eventos Científicos, Tecnológicos e/ou de Inovação - ARC",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
-      "prazo_inscricao": "04/12/2026",
-      "valor": "não informado",
-      "objeto": "apoiar a realização no Brasil de eventos de grande porte, de abrangência mundial, internacional ou nacional, relacionados a ciência, tecnologia e inovação, tais como encontros, congressos e outros similares que visem contribuir significativamente para o desenvolvimento científico e tecnológico e a inovação do País.",
-      "publico_alvo": "pesquisadores, sociedades ou associações científicas e/ou tecnológicas, e organizações não governamentais",
-      "resumo": "A CNPq chama pesquisadores e organizações a financiar eventos científicos, tecnológicos ou de inovação de grande porte no Brasil. As propostas devem estar nas linhas de eventos mundiais ou nacionais/internacionais, com histórico de realização e atender critérios de elegibilidade. O valor máximo é 15% do valor solicitado, com contrapartida obrigatória. As inscrições vão de 14/10/2026 a 04/12/2026.",
-      "principais_requisitos": [
-        "Evento enquadrado em Linha 1 (Mundial) ou Linha 2 (Nacional/Internacional)",
-        "Histórico de realização ≥5 anos (ou ≥10 anos) e promovido por sociedade/associação científica ou tecnológica",
-        "Proposta dentro do prazo 14/10/2026 a 04/12/2026",
-        "Cumprimento dos critérios de elegibilidade e não ter recebido auxílio CNPq nesta chamada",
-        "Financiamento máximo de 15% do valor solicitado com contrapartida equivalente",
-        "Prazo de execução máximo de 5 anos e relatório de execução em até 60 dias"
-      ],
-      "tipo_edital": "ongs",
-      "data_coleta": "2026-11-25T14:18:29",
-      "data_analise": "2026-11-25T12:15:40"
-    },
-    {
-      "id": 5,
-      "orgao": "CNPq",
-      "titulo": "Chamada Pública CNPq/MCTI N° 36/2026 - Apoio a cursos de curta duração em biodiversidade, no âmbito do Centro Franco-Brasileiro de Biodiversidade Amazônica (CFBBA)",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamada-publica-cnpq-N-36-2026",
-      "prazo_inscricao": "03/11/2026 a 12/02/2027",
-      "valor": "até R$ 1.000.000,00",
-      "objeto": "Apoiar a realização de cursos de curta duração em biodiversidade, a serem oferecidos no âmbito do Centro Franco-Brasileiro de Biodiversidade Amazônica (CFBBA), em nível de pós-graduação.",
-      "publico_alvo": "Professor ou pesquisador brasileiro, nato ou naturalizado",
-      "resumo": "O CNPq e o MCTI apoiam cursos de curta duração em biodiversidade no Centro Franco-Brasileiro de Biodiversidade Amazônica. Podem participar professores e pesquisadores brasileiros. Os cursos são de pós-graduação, presenciais ou híbridos, com docentes do Brasil e da França. O valor total é de até R$ 1 milhão e as inscrições vão até 12/02/2027.",
-      "principais_requisitos": [
-        "Professor ou pesquisador brasileiro, nato ou naturalizado",
-        "Cursos de curta duração em biodiversidade, nível de pós-graduação",
-        "Modalidades presencial e híbrida",
-        "Ministrados por professores ou pesquisadores do Brasil e da França",
-        "Uma única proposta por proponente",
-        "Prazo máximo de execução de 18 meses"
-      ],
-      "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-11-25T14:18:15",
-      "data_analise": "2026-11-25T12:14:56"
-    },
-    {
-      "id": 4,
-      "orgao": "CNPq",
-      "titulo": "Chamada CNPq/MIR Nº 23/2026 - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
-      "prazo_inscricao": "01/03/2027",
-      "valor": "R$ 400.000,00",
-      "objeto": "Fomentar a produção científica sobre a formação e reprodução das desigualdades étnico-raciais e suas implicações para ciência, educação e sociedade brasileiras. Financiar pesquisas que analisem, compreendam e produzam evidências sobre esses processos.",
-      "publico_alvo": "Doutores com currículo Lattes atualizado, vinculados à instituição de execução e que atuem como coordenadores do projeto",
-      "resumo": "O edital CNPq/MIR 23/2026 destina recursos para pesquisas sobre desigualdades étnico-raciais na ciência, educação e sociedade. O financiamento máximo por projeto é de R$ 400.000,00, com inscrições de 19/11/2026 a 01/03/2027. São elegíveis doutores com currículo Lattes atualizado, vinculados à instituição e que atuem como coordenadores. As propostas devem estar alinhadas a linhas temáticas sobre desigualdades na ciência, sociedade ou educação.",
-      "principais_requisitos": [
-        "Currículo Lattes atualizado",
-        "Título de Doutor",
-        "Ser coordenador do projeto",
-        "Vínculo formal com a instituição de execução"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:18:06",
-      "data_analise": "2026-11-25T12:13:51"
-    },
-    {
-      "id": 3,
-      "orgao": "CNPq",
-      "titulo": "Chamada Pública CNPq/CAPES Nº 30/2026 – Programa de Mestrado e Doutorado Acadêmico para Inovação – MAI/DAI",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
-      "prazo_inscricao": "19/08/2026 a 11/12/2026",
-      "valor": "R$ 62.440.000,00",
-      "objeto": "Financia bolsas de mestrado e doutorado para promover a formação de recursos humanos em nível de graduação e pós-graduação. O programa estimula pesquisas inovadoras em parceria com instituições e empresas.",
-      "publico_alvo": "estudantes de pós-graduação e instituições de ensino superior (ICTs) que desenvolvem projetos em parceria com empresas, órgãos governamentais ou entidades do terceiro setor",
-      "resumo": "O edital CNPq/CAPES 30/2026 destina recursos a bolsas de mestrado e doutorado para promover inovação em parceria com empresas, órgãos e entidades do terceiro setor. As propostas podem ser submetidas por Instituições Científicas, Tecnológicas e de Inovação (ICTs) em duas linhas de parceria. Os projetos têm duração máxima de 48 meses e devem contar com contrapartida mínima da Instituição Parceira. As inscrições ficam abertas de 19/08/2026 a 11/12/2026.",
-      "principais_requisitos": [
-        "ICTs devem possuir histórico de parcerias com empresas, órgãos ou entidades do terceiro setor (Linha 1 ou 2).",
-        "Proposta deve contar com orientador acadêmico e supervisor da Instituição Parceira.",
-        "Bolsistas de mestrado e doutorado devem estar matriculados regularmente em pós-graduação.",
-        "Bolsistas de iniciação tecnológica industrial devem estar matriculados em graduação e vinculados ao projeto.",
-        "Contrapartida mínima da Instituição Parceira deve ser comprovada, sendo ao menos 50% financeira para médias e grandes empresas."
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:17:55",
-      "data_analise": "2026-11-25T12:13:10"
-    },
-    {
-      "id": 2,
-      "orgao": "CNPq",
-      "titulo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 - Cooperação Brasil-Suécia",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
-      "prazo_inscricao": "12/03/2027",
-      "valor": "até R$ 1.500.000,00",
-      "objeto": "Selecionar candidatos para desenvolver parte de suas pesquisas doutorais ou projetos de pós-doutorado na Suécia em áreas consensuais entre CNPq, CISB e SAAB AB. O edital destina recursos a bolsas de pesquisa no exterior.",
-      "publico_alvo": "candidatos que desejam desenvolver parte de suas pesquisas doutorais ou projetos de pós-doutorado na Suécia",
-      "resumo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 abre inscrições de 11/11/2026 a 12/03/2027. Seleciona pesquisadores com doutorado ou pós-doutorado para desenvolver parte de suas pesquisas ou projetos de pós-doutorado na Suécia. O financiamento total pode chegar a R$ 1.500.000,00, destinados a bolsas de pós-doutorado no exterior (até 7) e de doutorado-sanduíche (até 3). As áreas prioritárias incluem redes de comunicação, sistemas autônomos, engenharia aeronáutica, propulsão, materiais e desempenho humano.",
-      "principais_requisitos": [
-        "Ser pesquisador com doutorado no exterior ou pós-doutorado",
-        "Desenvolver pesquisa ou projeto nas áreas consensuais entre CNPq, CISB e SAAB AB",
-        "Cumprir os critérios de elegibilidade previstos na RN 07/2018",
-        "Submeter proposta dentro do prazo de 11/11/2026 a 12/03/2027",
-        "Não enviar proposta fora do prazo, pois será indeferida"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:17:42",
-      "data_analise": "2026-11-25T12:12:23"
-    },
-    {
-      "id": 1,
-      "orgao": "CNPq",
-      "titulo": "Chamada Pública CNPq/Petrobras N° 31/2026 - Projeto InspirAÇÃO",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
-      "prazo_inscricao": "26/10/2026 a 08/12/2026",
-      "valor": "R$ 30.240.000,00",
-      "objeto": "Apoiar instituições interessadas em integrar o Projeto InspirAÇÃO por meio da concessão de bolsas de Apoio Técnico em Extensão no País (ATP-B) a jovens negras estudantes do ensino médio, em três ciclos de 36 meses cada.",
-      "publico_alvo": "Instituições Científicas, Tecnológicas e de Inovação (ICT) e Instituições de Ensino Superior (IES)",
-      "resumo": "A Chamada CNPq/Petrobras N° 31/2026 apoia o Projeto InspirAÇÃO, concedendo bolsas ATP-B a jovens negras do ensino médio. Podem participar ICTs e IES que desenvolvam projetos nas áreas de petróleo, energia, tecnologias sociais e sustentabilidade. As inscrições vão de 26/10/2026 a 08/12/2026. O valor global é de R$ 30.240.000,00.",
-      "principais_requisitos": [
-        "Ser ICT ou IES",
-        "Possuir políticas de pesquisa científica consolidadas",
-        "Ter capacidade para desenvolver programas de apoio à formação no Ensino Médio",
-        "Envolver escolas públicas nos territórios de atuação da Petrobras",
-        "Apresentar proposta nas áreas de petróleo, energia, tecnologias sociais e sustentabilidade"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-11-25T14:17:31",
-      "data_analise": "2026-11-25T12:11:48"
     }
   ]
 }
