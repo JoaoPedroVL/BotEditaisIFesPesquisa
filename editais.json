@@ -1,7 +1,29 @@
 {
-  "gerado_em": "2026-12-24T16:31:16",
+  "gerado_em": "2026-12-28T20:00:36",
   "total": 49,
   "editais": [
+    {
+      "id": 19,
+      "orgao": "CAPES",
+      "titulo": "PROGRAMA CAPES/UNIVERSIDADE DE PURDUE PARA PROJETOS CONJUNTOS DE PESQUISA",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-purdue-para-projetos-conjuntos-de-pesquisa",
+      "prazo_inscricao": "10 de junho de 2026",
+      "valor": "não informado",
+      "objeto": "Selecionar projetos conjuntos de pesquisa desenvolvidos por grupos brasileiros e estadunidenses vinculados a instituições de ensino superior. O objetivo é apoiar e fomentar o intercâmbio científico entre os grupos.",
+      "publico_alvo": "grupos de pesquisa brasileiros e estadunidenses vinculados a instituições de ensino superior ou de pesquisa",
+      "resumo": "O edital CAPES/Purdue destina-se à seleção de projetos de pesquisa conjunta entre instituições brasileiras e a Universidade de Purdue. Financia bolsas de doutorado sanduíche e pós-doutorado, com recursos por até 4 anos. As inscrições encerram em 10 de junho de 2026 e são feitas exclusivamente online. Só o coordenador pode inscrever os candidatos.",
+      "principais_requisitos": [
+        "Projeto conjunto de pesquisa desenvolvido por grupos brasileiros e estadunidenses vinculados a instituições de ensino superior ou de pesquisa",
+        "Duração máxima de financiamento: 4 anos",
+        "Missões de trabalho com duração entre 7 e 10 dias",
+        "Documentação obrigatória anexada eletronicamente ao formulário de inscrição",
+        "Inscrição gratuita via internet, preenchimento do formulário",
+        "Somente o coordenador do projeto pode realizar a inscrição dos candidatos"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-28T19:56:30",
+      "data_analise": "2026-11-25T12:27:20"
+    },
     {
       "id": 82,
       "orgao": "CAPES",
@@ -21,7 +43,7 @@
         "Respeitar prazos de análise e recursos"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:27:26",
+      "data_coleta": "2026-12-28T19:56:20",
       "data_analise": "2026-11-25T13:38:56"
     },
     {
@@ -40,7 +62,7 @@
         "Apresentação por titular de Pró-reitoria de pós-graduação ou equivalente"
       ],
       "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-12-24T16:27:04",
+      "data_coleta": "2026-12-28T19:56:00",
       "data_analise": "2026-11-25T13:36:47"
     },
     {
@@ -61,7 +83,7 @@
         "Prazo de execução de 24 meses"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:26:53",
+      "data_coleta": "2026-12-28T19:55:50",
       "data_analise": "2026-11-25T13:36:03"
     },
     {
@@ -83,7 +105,7 @@
         "Solicitar parcelamento, com parcela mínima de 20% do valor da bolsa"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:26:44",
+      "data_coleta": "2026-12-28T19:55:43",
       "data_analise": "2026-11-25T13:34:00"
     },
     {
@@ -103,7 +125,7 @@
         "Estágio vinculado a projetos de PD&I desenvolvidos em IES/P no Espírito Santo"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:26:35",
+      "data_coleta": "2026-12-28T19:55:34",
       "data_analise": "2026-11-25T13:32:51"
     },
     {
@@ -125,7 +147,7 @@
         "Observância à Lei Complementar 978/2021 e manual de recursos da FAPES"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:26:27",
+      "data_coleta": "2026-12-28T19:55:23",
       "data_analise": "2026-11-25T13:30:35"
     },
     {
@@ -147,7 +169,7 @@
         "Prazo máximo de execução de 12 meses"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:26:18",
+      "data_coleta": "2026-12-28T19:55:15",
       "data_analise": "2026-11-25T13:29:53"
     },
     {
@@ -169,7 +191,7 @@
         "Prestação de contas entregue em até 30 dias após a contratação"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:26:09",
+      "data_coleta": "2026-12-28T19:55:06",
       "data_analise": "2026-11-25T13:28:57"
     },
     {
@@ -190,7 +212,7 @@
         "projeto artístico original e inédita"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:25:57",
+      "data_coleta": "2026-12-28T19:54:58",
       "data_analise": "2026-11-25T13:28:09"
     },
     {
@@ -211,7 +233,7 @@
         "apresentar apenas uma proposta no âmbito do edital"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:25:47",
+      "data_coleta": "2026-12-28T19:54:48",
       "data_analise": "2026-11-25T13:27:21"
     },
     {
@@ -229,8 +251,29 @@
         "ter currículo Lattes atualizado há até 6 meses da submissão"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:25:24",
+      "data_coleta": "2026-12-28T19:54:23",
       "data_analise": "2026-11-25T13:26:26"
+    },
+    {
+      "id": 18,
+      "orgao": "CAPES",
+      "titulo": "EDITAL 6/2026 - PROGRAMA DE DESENVOLVIMENTO DA PÓS-GRADUAÇÃO (PDPG) – PARCERIAS ESTRATÉGICAS NOS ESTADOS V – REDE DE PESQUISA E DESENVOLVIMENTO DA AMAZÔNIA LEGAL",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-amazonia-legal",
+      "prazo_inscricao": "02 de outubro de 2026",
+      "valor": "R$ 114.861.794,40",
+      "objeto": "Financia o desenvolvimento de programas de pós‑graduação na Amazônia Legal, reduzindo assimetrias regionais e apoiando a formação, fixação e internacionalização de recursos humanos de alto nível para pesquisa, inovação e produção científica. O programa também promove redes de colaboração e a interiorização da pós‑graduação.",
+      "publico_alvo": "Dirigentes de Fundação Estadual de Amparo à Pesquisa (FAP) vinculadas ao CONFAP",
+      "resumo": "O edital destina recursos da CAPES para apoiar programas de pós‑graduação na Amazônia Legal. Financia até 36 projetos, com contrapartida mínima de 20% da FAP. Os proponentes devem ser dirigentes de FAP vinculadas ao CONFAP. As propostas devem estar alinhadas a eixos estratégicos e ser submetidas até 02/10/2026. O objetivo é reduzir assimetrias regionais, formar recursos humanos de alto nível e promover pesquisa e inovação sustentável.",
+      "principais_requisitos": [
+        "Dirigente de FAP vinculada ao CONFAP",
+        "Alinhamento a um ou mais eixos estratégicos",
+        "Contrapartida mínima de 20% do valor da CAPES",
+        "Submissão via SICAPES até 17h de 02 de outubro de 2026",
+        "Máximo de 36 projetos financiados"
+      ],
+      "tipo_edital": "instituicoes_federais",
+      "data_coleta": "2026-12-28T19:54:12",
+      "data_analise": "2026-11-25T12:26:49"
     },
     {
       "id": 67,
@@ -251,7 +294,7 @@
         "Pesquisadores ativos e vinculados a instituições públicas ou privadas"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:24:47",
+      "data_coleta": "2026-12-28T19:53:42",
       "data_analise": "2026-11-25T13:24:37"
     },
     {
@@ -273,7 +316,7 @@
         "Adimplente junto à FAPES"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:24:41",
+      "data_coleta": "2026-12-28T19:53:36",
       "data_analise": "2026-11-25T13:24:08"
     },
     {
@@ -295,7 +338,7 @@
         "Duração da missão entre 1 e 3 meses, conforme tabela de estágio técnico-científico"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:24:36",
+      "data_coleta": "2026-12-28T19:53:31",
       "data_analise": "2026-11-25T13:23:39"
     },
     {
@@ -317,7 +360,7 @@
         "Adimplente junto à FAPES"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:24:32",
+      "data_coleta": "2026-12-28T19:53:26",
       "data_analise": "2026-11-25T13:23:06"
     },
     {
@@ -338,7 +381,7 @@
         "Seguir critérios de elegibilidade e apresentar documentos exigidos no item 5.4"
       ],
       "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-12-24T16:24:25",
+      "data_coleta": "2026-12-28T19:53:20",
       "data_analise": "2026-11-25T13:22:31"
     },
     {
@@ -353,7 +396,7 @@
       "resumo": "Edital PRPPG N° 03/2026 trata de cadastro de reservas para PIBIC/PIVIC e similares. Não há detalhes de público, prazo ou valores.",
       "principais_requisitos": [],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:24:20",
+      "data_coleta": "2026-12-28T19:53:14",
       "data_analise": "2026-11-25T13:21:46"
     },
     {
@@ -368,7 +411,7 @@
       "resumo": "O edital apoia alunos do ensino médio do IFES e seus orientadores em feiras de ciências e olimpíadas. Não há informações sobre participação, prazos ou valores.",
       "principais_requisitos": [],
       "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-12-24T16:24:16",
+      "data_coleta": "2026-12-28T19:53:11",
       "data_analise": "2026-11-25T13:21:29"
     },
     {
@@ -383,7 +426,7 @@
       "resumo": "Edital PRPPG N° 02/2026 trata de cadastro de reserva para novos pesquisadores. Não há detalhes de público, requisitos ou prazo.",
       "principais_requisitos": [],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:24:13",
+      "data_coleta": "2026-12-28T19:53:08",
       "data_analise": "2026-11-25T13:20:51"
     },
     {
@@ -405,7 +448,7 @@
         "Ter despesas de transporte e diárias custeadas"
       ],
       "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-12-24T16:24:09",
+      "data_coleta": "2026-12-28T19:53:04",
       "data_analise": "2026-11-25T13:20:31"
     },
     {
@@ -424,7 +467,7 @@
         "Disponibilidade para contato eletrônico e reuniões conforme cronograma"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:24:05",
+      "data_coleta": "2026-12-28T19:52:59",
       "data_analise": "2026-11-25T13:19:55"
     },
     {
@@ -442,7 +485,7 @@
         "Apresentar a documentação exigida até 1º de fevereiro de 2026, às 23h59m"
       ],
       "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-12-24T16:24:00",
+      "data_coleta": "2026-12-28T19:52:54",
       "data_analise": "2026-11-25T13:19:30"
     },
     {
@@ -464,7 +507,7 @@
         "Respeitar os procedimentos e prazos regulamentares"
       ],
       "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:23:47",
+      "data_coleta": "2026-12-28T19:52:42",
       "data_analise": "2026-11-25T13:18:44"
     },
     {
@@ -486,7 +529,7 @@
         "Propostas idênticas a editais anteriores não serão aceitas"
       ],
       "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-12-24T16:23:34",
+      "data_coleta": "2026-12-28T19:52:30",
       "data_analise": "2026-11-25T13:18:09"
     },
     {
@@ -506,8 +549,112 @@
         "Possuir aptidão para matrícula (ex.: não ter impedimentos que impeçam a participação)"
       ],
       "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-12-24T16:23:23",
+      "data_coleta": "2026-12-28T19:52:19",
       "data_analise": "2026-11-25T13:17:27"
+    },
+    {
+      "id": 9,
+      "orgao": "FAPES",
+      "titulo": "EDITAL FAPES Nº 28/2026 - ELAS INOVAM",
+      "link": "https://fapes.es.gov.br/media/Editais/edital_fapes_n_28-2026_-_elas_inovam_-lancamento.pdf?v=1794337738000",
+      "prazo_inscricao": "não informado",
+      "valor": "até R$ 3,204 milhões (três milhões, duzentos e quatro mil reais)",
+      "objeto": "Apoiar soluções inovadoras e negócios liderados por mulheres no Espírito Santo, por meio de subvenção econômica, bolsa e oficinas e mentorias em parceria com o Sebrae-ES.",
+      "publico_alvo": "Mulheres com 18 anos ou mais, residentes no Espírito Santo, que sejam ou constituam uma empresa beneficiária (CNPJ) para contratação.",
+      "resumo": "O Edital FAPES 28/2026 Elas Inovam apoia negócios inovadores liderados por mulheres no Espírito Santo. Oferece subvenção econômica, bolsas e mentorias em parceria com o Sebrae-ES, divididos em dois ciclos: Ideação (até R$ 30 mil) e Consolidação (até R$ 50 mil). Podem participar mulheres maiores de 18 anos residentes no estado, mediante empresa (CNPJ).",
+      "principais_requisitos": [
+        "Mulher com 18 anos ou mais",
+        "Residente no Espírito Santo",
+        "Ser representante legal da empresa beneficiária",
+        "Empresa pode ser constituída após seleção (prazo de 20 dias)",
+        "Contrapartida financeira de 5% da subvenção"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-28T19:51:07",
+      "data_analise": "2026-11-25T12:19:24"
+    },
+    {
+      "id": 8,
+      "orgao": "CNPq",
+      "titulo": "Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+      "prazo_inscricao": "07/01/2027",
+      "valor": "R$425.438.160,00",
+      "objeto": "Conceder bolsas nas modalidades Produtividade em Desenvolvimento Tecnológico e Extensão Inovadora (DT), Produtividade em Pesquisa (PQ) e Produtividade em Pesquisa Sênior (PQ-Sr).",
+      "publico_alvo": "Pesquisadores que se destaquem entre seus pares, com produção científica, tecnológica e de inovação de destaque.",
+      "resumo": "A Chamada CNPq nº 33/2026 concede bolsas de produtividade nas modalidades DT, PQ e PQ-Sr. Podem participar pesquisadores com produção destacada em ciência, tecnologia e inovação. As inscrições vão de 07/10/2026 a 07/01/2027. O valor global estimado é de R$425.438.160,00 para a Linha 1.",
+      "principais_requisitos": [
+        "Pesquisador com destaque na área de atuação",
+        "Produção científica, tecnológica e de inovação de destaque",
+        "Enquadramento nas linhas DT, PQ ou PQ-Sr",
+        "Submissão na Plataforma Integrada Carlos Chagas",
+        "Atender aos requisitos mínimos de elegibilidade do Anexo I"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-28T19:50:54",
+      "data_analise": "2026-11-25T12:18:10"
+    },
+    {
+      "id": 7,
+      "orgao": "CNPq",
+      "titulo": "Chamada Pública MCTI/CNPq/ANR N° 32/2026",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+      "prazo_inscricao": "31/03/2027",
+      "valor": "até R$ 6.000.000,00",
+      "objeto": "Selecionar até 4 projetos de pesquisa conjuntos Brasil‑França que contribuam para o desenvolvimento científico, tecnológico e de inovação do país. Financiamento de recursos para as equipes brasileiras e francesas.",
+      "publico_alvo": "pessoas interessadas, especialmente grupos de pesquisa brasileiros e franceses",
+      "resumo": "A chamada CNPq/ANR 32/2026 seleciona até 4 projetos conjuntos Brasil‑França para pesquisa que avance ciência, tecnologia e inovação. O financiamento vai até R$ 6 milhões, sendo repartido entre as equipes dos dois países. Inscrições vão de 03/09/2026 a 31/03/2027. O prazo para envio das propostas é 31/03/2027. A avaliação ocorre de abril a setembro de 2027.",
+      "principais_requisitos": [
+        "Cumprir termos e condições da chamada e requisitos da ANR",
+        "Proposta dentro do prazo de submissão (03/09/2026 a 31/03/2027)",
+        "Adequação das áreas da proposta às áreas estratégicas da chamada",
+        "Elegibilidade do proponente, da equipe e da instituição de execução",
+        "Conformidade com requisitos específicos da ANR"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-28T19:50:35",
+      "data_analise": "2026-11-25T12:16:26"
+    },
+    {
+      "id": 4,
+      "orgao": "CNPq",
+      "titulo": "Chamada CNPq/MIR Nº 23/2026 - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
+      "prazo_inscricao": "01/03/2027",
+      "valor": "R$ 400.000,00",
+      "objeto": "Fomentar a produção científica sobre a formação e reprodução das desigualdades étnico-raciais e suas implicações para ciência, educação e sociedade brasileiras. Financiar pesquisas que analisem, compreendam e produzam evidências sobre esses processos.",
+      "publico_alvo": "Doutores com currículo Lattes atualizado, vinculados à instituição de execução e que atuem como coordenadores do projeto",
+      "resumo": "O edital CNPq/MIR 23/2026 destina recursos para pesquisas sobre desigualdades étnico-raciais na ciência, educação e sociedade. O financiamento máximo por projeto é de R$ 400.000,00, com inscrições de 19/11/2026 a 01/03/2027. São elegíveis doutores com currículo Lattes atualizado, vinculados à instituição e que atuem como coordenadores. As propostas devem estar alinhadas a linhas temáticas sobre desigualdades na ciência, sociedade ou educação.",
+      "principais_requisitos": [
+        "Currículo Lattes atualizado",
+        "Título de Doutor",
+        "Ser coordenador do projeto",
+        "Vínculo formal com a instituição de execução"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-28T19:48:31",
+      "data_analise": "2026-11-25T12:13:51"
+    },
+    {
+      "id": 2,
+      "orgao": "CNPq",
+      "titulo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 - Cooperação Brasil-Suécia",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
+      "prazo_inscricao": "12/03/2027",
+      "valor": "até R$ 1.500.000,00",
+      "objeto": "Selecionar candidatos para desenvolver parte de suas pesquisas doutorais ou projetos de pós-doutorado na Suécia em áreas consensuais entre CNPq, CISB e SAAB AB. O edital destina recursos a bolsas de pesquisa no exterior.",
+      "publico_alvo": "candidatos que desejam desenvolver parte de suas pesquisas doutorais ou projetos de pós-doutorado na Suécia",
+      "resumo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 abre inscrições de 11/11/2026 a 12/03/2027. Seleciona pesquisadores com doutorado ou pós-doutorado para desenvolver parte de suas pesquisas ou projetos de pós-doutorado na Suécia. O financiamento total pode chegar a R$ 1.500.000,00, destinados a bolsas de pós-doutorado no exterior (até 7) e de doutorado-sanduíche (até 3). As áreas prioritárias incluem redes de comunicação, sistemas autônomos, engenharia aeronáutica, propulsão, materiais e desempenho humano.",
+      "principais_requisitos": [
+        "Ser pesquisador com doutorado no exterior ou pós-doutorado",
+        "Desenvolver pesquisa ou projeto nas áreas consensuais entre CNPq, CISB e SAAB AB",
+        "Cumprir os critérios de elegibilidade previstos na RN 07/2018",
+        "Submeter proposta dentro do prazo de 11/11/2026 a 12/03/2027",
+        "Não enviar proposta fora do prazo, pois será indeferida"
+      ],
+      "tipo_edital": "outro",
+      "data_coleta": "2026-12-28T19:48:20",
+      "data_analise": "2026-11-25T12:12:23"
     },
     {
       "id": 46,
@@ -618,49 +765,6 @@
       "data_analise": "2026-11-25T12:30:38"
     },
     {
-      "id": 19,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa CAPES/Purdue para Projetos Conjuntos de Pesquisa",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-purdue-para-projetos-conjuntos-de-pesquisa",
-      "prazo_inscricao": "10 de junho de 2026",
-      "valor": "não informado",
-      "objeto": "Selecionar projetos conjuntos de pesquisa desenvolvidos por grupos brasileiros e estadunidenses vinculados a instituições de ensino superior. O objetivo é apoiar e fomentar o intercâmbio científico entre os grupos.",
-      "publico_alvo": "grupos de pesquisa brasileiros e estadunidenses vinculados a instituições de ensino superior ou de pesquisa",
-      "resumo": "O edital CAPES/Purdue destina-se à seleção de projetos de pesquisa conjunta entre instituições brasileiras e a Universidade de Purdue. Financia bolsas de doutorado sanduíche e pós-doutorado, com recursos por até 4 anos. As inscrições encerram em 10 de junho de 2026 e são feitas exclusivamente online. Só o coordenador pode inscrever os candidatos.",
-      "principais_requisitos": [
-        "Projeto conjunto de pesquisa desenvolvido por grupos brasileiros e estadunidenses vinculados a instituições de ensino superior ou de pesquisa",
-        "Duração máxima de financiamento: 4 anos",
-        "Missões de trabalho com duração entre 7 e 10 dias",
-        "Documentação obrigatória anexada eletronicamente ao formulário de inscrição",
-        "Inscrição gratuita via internet, preenchimento do formulário",
-        "Somente o coordenador do projeto pode realizar a inscrição dos candidatos"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:14:25",
-      "data_analise": "2026-11-25T12:27:20"
-    },
-    {
-      "id": 18,
-      "orgao": "CAPES",
-      "titulo": "Edital aberto: Programa Rede de Pesquisa e Desenvolvimento da Amazônia Legal",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-amazonia-legal",
-      "prazo_inscricao": "02 de outubro de 2026",
-      "valor": "R$ 114.861.794,40",
-      "objeto": "Financia o desenvolvimento de programas de pós‑graduação na Amazônia Legal, reduzindo assimetrias regionais e apoiando a formação, fixação e internacionalização de recursos humanos de alto nível para pesquisa, inovação e produção científica. O programa também promove redes de colaboração e a interiorização da pós‑graduação.",
-      "publico_alvo": "Dirigentes de Fundação Estadual de Amparo à Pesquisa (FAP) vinculadas ao CONFAP",
-      "resumo": "O edital destina recursos da CAPES para apoiar programas de pós‑graduação na Amazônia Legal. Financia até 36 projetos, com contrapartida mínima de 20% da FAP. Os proponentes devem ser dirigentes de FAP vinculadas ao CONFAP. As propostas devem estar alinhadas a eixos estratégicos e ser submetidas até 02/10/2026. O objetivo é reduzir assimetrias regionais, formar recursos humanos de alto nível e promover pesquisa e inovação sustentável.",
-      "principais_requisitos": [
-        "Dirigente de FAP vinculada ao CONFAP",
-        "Alinhamento a um ou mais eixos estratégicos",
-        "Contrapartida mínima de 20% do valor da CAPES",
-        "Submissão via SICAPES até 17h de 02 de outubro de 2026",
-        "Máximo de 36 projetos financiados"
-      ],
-      "tipo_edital": "instituicoes_federais",
-      "data_coleta": "2026-12-24T16:14:16",
-      "data_analise": "2026-11-25T12:26:49"
-    },
-    {
       "id": 15,
       "orgao": "CAPES",
       "titulo": "Edital aberto: Prêmio CAPES de Tese",
@@ -680,110 +784,6 @@
       "tipo_edital": "outro",
       "data_coleta": "2026-12-24T16:13:45",
       "data_analise": "2026-11-25T12:24:48"
-    },
-    {
-      "id": 9,
-      "orgao": "FAPES",
-      "titulo": "EDITAL FAPES Nº 28/2026 - ELAS INOVAM",
-      "link": "https://fapes.es.gov.br/media/Editais/edital_fapes_n_28-2026_-_elas_inovam_-lancamento.pdf?v=1794337738000",
-      "prazo_inscricao": "não informado",
-      "valor": "até R$ 3,204 milhões (três milhões, duzentos e quatro mil reais)",
-      "objeto": "Apoiar soluções inovadoras e negócios liderados por mulheres no Espírito Santo, por meio de subvenção econômica, bolsa e oficinas e mentorias em parceria com o Sebrae-ES.",
-      "publico_alvo": "Mulheres com 18 anos ou mais, residentes no Espírito Santo, que sejam ou constituam uma empresa beneficiária (CNPJ) para contratação.",
-      "resumo": "O Edital FAPES 28/2026 Elas Inovam apoia negócios inovadores liderados por mulheres no Espírito Santo. Oferece subvenção econômica, bolsas e mentorias em parceria com o Sebrae-ES, divididos em dois ciclos: Ideação (até R$ 30 mil) e Consolidação (até R$ 50 mil). Podem participar mulheres maiores de 18 anos residentes no estado, mediante empresa (CNPJ).",
-      "principais_requisitos": [
-        "Mulher com 18 anos ou mais",
-        "Residente no Espírito Santo",
-        "Ser representante legal da empresa beneficiária",
-        "Empresa pode ser constituída após seleção (prazo de 20 dias)",
-        "Contrapartida financeira de 5% da subvenção"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:13:08",
-      "data_analise": "2026-11-25T12:19:24"
-    },
-    {
-      "id": 8,
-      "orgao": "CNPq",
-      "titulo": "Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
-      "prazo_inscricao": "07/01/2027",
-      "valor": "R$425.438.160,00",
-      "objeto": "Conceder bolsas nas modalidades Produtividade em Desenvolvimento Tecnológico e Extensão Inovadora (DT), Produtividade em Pesquisa (PQ) e Produtividade em Pesquisa Sênior (PQ-Sr).",
-      "publico_alvo": "Pesquisadores que se destaquem entre seus pares, com produção científica, tecnológica e de inovação de destaque.",
-      "resumo": "A Chamada CNPq nº 33/2026 concede bolsas de produtividade nas modalidades DT, PQ e PQ-Sr. Podem participar pesquisadores com produção destacada em ciência, tecnologia e inovação. As inscrições vão de 07/10/2026 a 07/01/2027. O valor global estimado é de R$425.438.160,00 para a Linha 1.",
-      "principais_requisitos": [
-        "Pesquisador com destaque na área de atuação",
-        "Produção científica, tecnológica e de inovação de destaque",
-        "Enquadramento nas linhas DT, PQ ou PQ-Sr",
-        "Submissão na Plataforma Integrada Carlos Chagas",
-        "Atender aos requisitos mínimos de elegibilidade do Anexo I"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:12:55",
-      "data_analise": "2026-11-25T12:18:10"
-    },
-    {
-      "id": 7,
-      "orgao": "CNPq",
-      "titulo": "Chamada Pública MCTI/CNPq/ANR N° 32/2026",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
-      "prazo_inscricao": "31/03/2027",
-      "valor": "até R$ 6.000.000,00",
-      "objeto": "Selecionar até 4 projetos de pesquisa conjuntos Brasil‑França que contribuam para o desenvolvimento científico, tecnológico e de inovação do país. Financiamento de recursos para as equipes brasileiras e francesas.",
-      "publico_alvo": "pessoas interessadas, especialmente grupos de pesquisa brasileiros e franceses",
-      "resumo": "A chamada CNPq/ANR 32/2026 seleciona até 4 projetos conjuntos Brasil‑França para pesquisa que avance ciência, tecnologia e inovação. O financiamento vai até R$ 6 milhões, sendo repartido entre as equipes dos dois países. Inscrições vão de 03/09/2026 a 31/03/2027. O prazo para envio das propostas é 31/03/2027. A avaliação ocorre de abril a setembro de 2027.",
-      "principais_requisitos": [
-        "Cumprir termos e condições da chamada e requisitos da ANR",
-        "Proposta dentro do prazo de submissão (03/09/2026 a 31/03/2027)",
-        "Adequação das áreas da proposta às áreas estratégicas da chamada",
-        "Elegibilidade do proponente, da equipe e da instituição de execução",
-        "Conformidade com requisitos específicos da ANR"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:12:35",
-      "data_analise": "2026-11-25T12:16:26"
-    },
-    {
-      "id": 4,
-      "orgao": "CNPq",
-      "titulo": "Chamada CNPq/MIR Nº 23/2026 - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
-      "prazo_inscricao": "01/03/2027",
-      "valor": "R$ 400.000,00",
-      "objeto": "Fomentar a produção científica sobre a formação e reprodução das desigualdades étnico-raciais e suas implicações para ciência, educação e sociedade brasileiras. Financiar pesquisas que analisem, compreendam e produzam evidências sobre esses processos.",
-      "publico_alvo": "Doutores com currículo Lattes atualizado, vinculados à instituição de execução e que atuem como coordenadores do projeto",
-      "resumo": "O edital CNPq/MIR 23/2026 destina recursos para pesquisas sobre desigualdades étnico-raciais na ciência, educação e sociedade. O financiamento máximo por projeto é de R$ 400.000,00, com inscrições de 19/11/2026 a 01/03/2027. São elegíveis doutores com currículo Lattes atualizado, vinculados à instituição e que atuem como coordenadores. As propostas devem estar alinhadas a linhas temáticas sobre desigualdades na ciência, sociedade ou educação.",
-      "principais_requisitos": [
-        "Currículo Lattes atualizado",
-        "Título de Doutor",
-        "Ser coordenador do projeto",
-        "Vínculo formal com a instituição de execução"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:10:50",
-      "data_analise": "2026-11-25T12:13:51"
-    },
-    {
-      "id": 2,
-      "orgao": "CNPq",
-      "titulo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 - Cooperação Brasil-Suécia",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
-      "prazo_inscricao": "12/03/2027",
-      "valor": "até R$ 1.500.000,00",
-      "objeto": "Selecionar candidatos para desenvolver parte de suas pesquisas doutorais ou projetos de pós-doutorado na Suécia em áreas consensuais entre CNPq, CISB e SAAB AB. O edital destina recursos a bolsas de pesquisa no exterior.",
-      "publico_alvo": "candidatos que desejam desenvolver parte de suas pesquisas doutorais ou projetos de pós-doutorado na Suécia",
-      "resumo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 abre inscrições de 11/11/2026 a 12/03/2027. Seleciona pesquisadores com doutorado ou pós-doutorado para desenvolver parte de suas pesquisas ou projetos de pós-doutorado na Suécia. O financiamento total pode chegar a R$ 1.500.000,00, destinados a bolsas de pós-doutorado no exterior (até 7) e de doutorado-sanduíche (até 3). As áreas prioritárias incluem redes de comunicação, sistemas autônomos, engenharia aeronáutica, propulsão, materiais e desempenho humano.",
-      "principais_requisitos": [
-        "Ser pesquisador com doutorado no exterior ou pós-doutorado",
-        "Desenvolver pesquisa ou projeto nas áreas consensuais entre CNPq, CISB e SAAB AB",
-        "Cumprir os critérios de elegibilidade previstos na RN 07/2018",
-        "Submeter proposta dentro do prazo de 11/11/2026 a 12/03/2027",
-        "Não enviar proposta fora do prazo, pois será indeferida"
-      ],
-      "tipo_edital": "outro",
-      "data_coleta": "2026-12-24T16:10:39",
-      "data_analise": "2026-11-25T12:12:23"
     },
     {
       "id": 51,
